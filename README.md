@@ -143,10 +143,11 @@ signed with the debug key.
   [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
 - WHO guidance is cited and reworded (CC BY-NC-SA 3.0 IGO); the app is non-commercial.
 - Telangana Anganwadi centre list: Open Data Telangana, Government Open Data License - India.
+- Illustrations: made for GarbhMitra; the owner confirms they may be shown publicly.
 - Food names carry ICMR-NIN IFCT 2017 codes as references only; no NIN tables or nutrient values
   are included.
 
-**Code licence:** no open-source licence has been chosen yet, so all rights are reserved by the
+**Code licence:** no open-source licence, so all rights are reserved by the
 author. You are welcome to read the code and try the showcase APK; please ask before reusing it.
 
 ---

@@ -156,6 +156,8 @@ No advice is written on the cards until the clinical review approves it.
 
 ## 6. Record for each image (fill in)
 
+**Owner confirmation (1 Dec 2026):** the owner confirmed that all images in `assets/images/` may be used publicly (in the app, on GitHub and on the website). The tool used is not recorded below.
+
 | File name | Tool used | Date | Licence allows commercial app use? | Checked against section 1? |
 |---|---|---|---|---|
 | hero_mother_garden.webp | (owner to fill in) | 9 Nov 2026 | (owner to confirm) | Yes: no text, no medical items, calm pose. Added to the app, cropped to 3:2, 40 KB |
