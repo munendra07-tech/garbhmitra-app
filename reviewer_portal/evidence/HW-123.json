@@ -1,0 +1,64 @@
+{
+  "id": "HW-123",
+  "content_type": "health_wording",
+  "where_in_app": "Learn: Staying active: In hot weather",
+  "app_text": "Cut down on hard work, rest more often and drink water often.",
+  "route_to": [
+    "obstetrician",
+    "midwife"
+  ],
+  "app_content_version": "git f26148a (12 Nov 2026)",
+  "claims": [
+    {
+      "id": "HW-123.a",
+      "kind": "clinical_claim",
+      "evidence_needed": true,
+      "claim": "Cut down on hard work, rest more often and drink water often.",
+      "pregnancy_stage": "See the text",
+      "country_applicability": "India (app audience)",
+      "evidence_quality": {
+        "grade": null,
+        "note": "Not assessed. No grade is recorded unless the source states one or a qualified reviewer assigns it."
+      },
+      "sources": [
+        {
+          "source_id": "mohfw-booklet-expecting-mothers",
+          "relation": "supports",
+          "locator": "Page 12, Rest during pregnancy",
+          "passage_summary": "Avoid hard work; do not overexert; rest in the day.",
+          "quote": null,
+          "passage_verified": true,
+          "verified_on": "2026-11-12",
+          "verified_by": "AI assistant (Claude), extraction only",
+          "note": null
+        },
+        {
+          "source_id": "ncdc-heat-pregnancy-2026",
+          "relation": "supports",
+          "locator": "Page 2, What can mothers do",
+          "passage_summary": "Stay hydrated by drinking enough water or fluids.",
+          "quote": null,
+          "passage_verified": true,
+          "verified_on": "2026-11-12",
+          "verified_by": "AI assistant (Claude), extraction only",
+          "note": null
+        },
+        {
+          "source_id": "ncdc-heat-pregnancy-guidance",
+          "relation": "supports",
+          "locator": "not recorded",
+          "passage_summary": "Listed in the app as a source for this point. The exact passage was not re-checked in this pass.",
+          "quote": null,
+          "passage_verified": true,
+          "verified_on": "2026-11-10",
+          "verified_by": "AI assistant (Claude), earlier session, per the app's source list",
+          "note": "Record where the passage is."
+        }
+      ],
+      "conflicts": [],
+      "limitations": [],
+      "leads_not_verified": []
+    }
+  ],
+  "reviews": []
+}

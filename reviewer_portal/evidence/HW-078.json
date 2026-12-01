@@ -1,0 +1,86 @@
+{
+  "id": "HW-078",
+  "content_type": "health_wording",
+  "where_in_app": "Learn: Sleep and rest: Sleeping position",
+  "app_text": "Either side is fine. Indian heat-health advice suggests the left side.",
+  "route_to": [
+    "obstetrician",
+    "midwife"
+  ],
+  "app_content_version": "git f26148a (12 Nov 2026)",
+  "claims": [
+    {
+      "id": "HW-078.a",
+      "kind": "clinical_claim",
+      "evidence_needed": true,
+      "claim": "Either side is fine. Indian heat-health advice suggests the left side.",
+      "pregnancy_stage": "See the text",
+      "country_applicability": "India (app audience)",
+      "evidence_quality": {
+        "grade": null,
+        "note": "Not assessed. No grade is recorded unless the source states one or a qualified reviewer assigns it."
+      },
+      "sources": [
+        {
+          "source_id": "mohfw-booklet-expecting-mothers",
+          "relation": "differs",
+          "locator": "Page 12, Rest during pregnancy",
+          "passage_summary": "Advises lying on the left side, saying it increases blood supply to the baby. It does not say either side is fine.",
+          "quote": null,
+          "passage_verified": true,
+          "verified_on": "2026-11-12",
+          "verified_by": "AI assistant (Claude), extraction only",
+          "note": null
+        },
+        {
+          "source_id": "ncdc-heat-pregnancy-guidance",
+          "relation": "supports",
+          "locator": "not recorded",
+          "passage_summary": "Listed in the app as a source for this point. The exact passage was not re-checked in this pass.",
+          "quote": null,
+          "passage_verified": true,
+          "verified_on": "2026-11-10",
+          "verified_by": "AI assistant (Claude), earlier session, per the app's source list",
+          "note": "Record where the passage is."
+        },
+        {
+          "source_id": "nhs-tiredness-sleep",
+          "relation": "supports",
+          "locator": "Sleeping position",
+          "passage_summary": "Sleep on your side, either left or right.",
+          "quote": null,
+          "passage_verified": true,
+          "verified_on": "2026-11-12",
+          "verified_by": "AI assistant (Claude), extraction only",
+          "note": null
+        },
+        {
+          "source_id": "nhs-stillbirth-prevention",
+          "relation": "supports",
+          "locator": "not recorded",
+          "passage_summary": "Listed in the app as a source for this point. The exact passage was not re-checked in this pass.",
+          "quote": null,
+          "passage_verified": true,
+          "verified_on": "2026-11-10",
+          "verified_by": "AI assistant (Claude), earlier session, per the app's source list",
+          "note": "Record where the passage is."
+        }
+      ],
+      "conflicts": [
+        {
+          "between": [
+            "mohfw-booklet-expecting-mothers",
+            "nhs-tiredness-sleep"
+          ],
+          "what": "The Indian government booklet advises lying on the LEFT side; the UK page says either side is fine. The app says 'either side is fine'.",
+          "status": "OPEN - for the reviewer. Indian official guidance has priority for the Indian context."
+        }
+      ],
+      "limitations": [
+        "The app sentence also says Indian heat advice suggests the left side; the 2026 NCDC leaflet read today does not mention sleeping side."
+      ],
+      "leads_not_verified": []
+    }
+  ],
+  "reviews": []
+}

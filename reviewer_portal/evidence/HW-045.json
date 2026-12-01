@@ -1,0 +1,29 @@
+{
+  "id": "HW-045",
+  "content_type": "health_wording",
+  "where_in_app": "Appointments",
+  "app_text": "Write down the appointments your doctor, nurse or ASHA worker gives you. This app does not decide when you need check-ups.",
+  "route_to": [
+    "obstetrician"
+  ],
+  "app_content_version": "git f26148a (12 Nov 2026)",
+  "claims": [
+    {
+      "id": "HW-045.a",
+      "kind": "app_notice",
+      "evidence_needed": false,
+      "claim": "A notice about what the app does or does not do, or an instruction to follow the woman's own doctor. It makes no outside health claim.",
+      "pregnancy_stage": "Not applicable",
+      "country_applicability": "Not applicable",
+      "evidence_quality": {
+        "grade": null,
+        "note": "Not applicable: this text makes no outside health claim."
+      },
+      "sources": [],
+      "conflicts": [],
+      "limitations": [],
+      "leads_not_verified": []
+    }
+  ],
+  "reviews": []
+}

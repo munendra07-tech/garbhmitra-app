@@ -1,0 +1,29 @@
+{
+  "id": "HW-149",
+  "content_type": "health_wording",
+  "where_in_app": "Working days",
+  "app_text": "These reminders repeat only on the days and times you choose. The app does not decide how often you should drink, rest or walk. If your doctor has told you to limit drinks or activity, follow that. Ask your employer or HR about workplace rules.",
+  "route_to": [
+    "obstetrician"
+  ],
+  "app_content_version": "git f26148a (12 Nov 2026)",
+  "claims": [
+    {
+      "id": "HW-149.a",
+      "kind": "app_notice",
+      "evidence_needed": false,
+      "claim": "A notice about what the app does or does not do, or an instruction to follow the woman's own doctor. It makes no outside health claim.",
+      "pregnancy_stage": "Not applicable",
+      "country_applicability": "Not applicable",
+      "evidence_quality": {
+        "grade": null,
+        "note": "Not applicable: this text makes no outside health claim."
+      },
+      "sources": [],
+      "conflicts": [],
+      "limitations": [],
+      "leads_not_verified": []
+    }
+  ],
+  "reviews": []
+}

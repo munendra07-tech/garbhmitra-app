@@ -1,0 +1,55 @@
+{
+  "id": "HW-071",
+  "content_type": "health_wording",
+  "where_in_app": "Learn: Antenatal check-ups: At a check-up",
+  "app_text": "Your blood pressure and weight are usually checked, and your blood and urine are tested.",
+  "route_to": [
+    "obstetrician",
+    "public-health expert"
+  ],
+  "app_content_version": "git f26148a (12 Nov 2026)",
+  "claims": [
+    {
+      "id": "HW-071.a",
+      "kind": "clinical_claim",
+      "evidence_needed": true,
+      "claim": "Your blood pressure and weight are usually checked, and your blood and urine are tested.",
+      "pregnancy_stage": "See the text",
+      "country_applicability": "India (app audience)",
+      "evidence_quality": {
+        "grade": null,
+        "note": "Not assessed. No grade is recorded unless the source states one or a qualified reviewer assigns it."
+      },
+      "sources": [
+        {
+          "source_id": "mohfw-booklet-expecting-mothers",
+          "relation": "supports",
+          "locator": "Page 5, Antenatal check-up",
+          "passage_summary": "Haemoglobin, blood pressure, urine, weight and abdomen are checked at every visit.",
+          "quote": null,
+          "passage_verified": true,
+          "verified_on": "2026-11-12",
+          "verified_by": "AI assistant (Claude), extraction only",
+          "note": null
+        },
+        {
+          "source_id": "mohfw-mcp-card-2018",
+          "relation": "supports",
+          "locator": "not recorded",
+          "passage_summary": "Listed in the app, but the card was read only through a search summary and could not be opened on 12 Nov 2026.",
+          "quote": null,
+          "passage_verified": false,
+          "verified_on": null,
+          "verified_by": null,
+          "note": null
+        }
+      ],
+      "conflicts": [],
+      "limitations": [
+        "The app says 'usually'; the Indian booklet says these are checked at every visit."
+      ],
+      "leads_not_verified": []
+    }
+  ],
+  "reviews": []
+}

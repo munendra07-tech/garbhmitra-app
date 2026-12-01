@@ -1,0 +1,158 @@
+{
+  "id": "LO-ALL",
+  "content_type": "food_list",
+  "where_in_app": "Food list: foods left out on purpose",
+  "app_text": "Six foods or groups are deliberately not on the food list.",
+  "route_to": [
+    "dietitian",
+    "obstetrician"
+  ],
+  "app_content_version": "git f26148a (12 Nov 2026)",
+  "claims": [
+    {
+      "id": "LO-001",
+      "kind": "clinical_claim",
+      "evidence_needed": true,
+      "claim": "Liver is not listed.",
+      "pregnancy_stage": "Whole pregnancy",
+      "country_applicability": "India",
+      "evidence_quality": {
+        "grade": null,
+        "note": "Not assessed. No grade is recorded unless the source states one or a qualified reviewer assigns it."
+      },
+      "sources": [
+        {
+          "source_id": "nhs-foods-to-avoid",
+          "relation": "supports",
+          "locator": "not recorded",
+          "passage_summary": "Listed in the app as a source for this point. The exact passage was not re-checked in this pass.",
+          "quote": null,
+          "passage_verified": true,
+          "verified_on": "2026-11-09",
+          "verified_by": "AI assistant (Claude), earlier session, per the app's source list",
+          "note": "Record where the passage is."
+        }
+      ],
+      "conflicts": [],
+      "limitations": [
+        "UK advice (very high vitamin A). The Indian booklet names meat as nutritious and does not mention liver."
+      ],
+      "leads_not_verified": []
+    },
+    {
+      "id": "LO-002",
+      "kind": "clinical_claim",
+      "evidence_needed": true,
+      "claim": "Shark, swordfish, marlin and king mackerel are not listed.",
+      "pregnancy_stage": "Whole pregnancy",
+      "country_applicability": "India",
+      "evidence_quality": {
+        "grade": null,
+        "note": "Not assessed. No grade is recorded unless the source states one or a qualified reviewer assigns it."
+      },
+      "sources": [
+        {
+          "source_id": "fda-fish-advice",
+          "relation": "supports",
+          "locator": "not recorded",
+          "passage_summary": "Listed in the app as a source for this point. The exact passage was not re-checked in this pass.",
+          "quote": null,
+          "passage_verified": true,
+          "verified_on": "2026-11-09",
+          "verified_by": "AI assistant (Claude), earlier session, per the app's source list",
+          "note": "Record where the passage is."
+        }
+      ],
+      "conflicts": [],
+      "limitations": [
+        "US FDA advice (high mercury). No Indian source found."
+      ],
+      "leads_not_verified": []
+    },
+    {
+      "id": "LO-003",
+      "kind": "clinical_claim",
+      "evidence_needed": true,
+      "claim": "Tuna is not listed.",
+      "pregnancy_stage": "Whole pregnancy",
+      "country_applicability": "India",
+      "evidence_quality": {
+        "grade": null,
+        "note": "Not assessed. No grade is recorded unless the source states one or a qualified reviewer assigns it."
+      },
+      "sources": [],
+      "conflicts": [],
+      "limitations": [
+        "Left for the dietitian. No source on file."
+      ],
+      "leads_not_verified": []
+    },
+    {
+      "id": "LO-004",
+      "kind": "clinical_claim",
+      "evidence_needed": true,
+      "claim": "Raw or undercooked meat, fish and eggs are not listed.",
+      "pregnancy_stage": "Whole pregnancy",
+      "country_applicability": "India",
+      "evidence_quality": {
+        "grade": null,
+        "note": "Not assessed. No grade is recorded unless the source states one or a qualified reviewer assigns it."
+      },
+      "sources": [
+        {
+          "source_id": "nhs-foods-to-avoid",
+          "relation": "supports",
+          "locator": "not recorded",
+          "passage_summary": "Listed in the app as a source for this point. The exact passage was not re-checked in this pass.",
+          "quote": null,
+          "passage_verified": true,
+          "verified_on": "2026-11-09",
+          "verified_by": "AI assistant (Claude), earlier session, per the app's source list",
+          "note": "Record where the passage is."
+        }
+      ],
+      "conflicts": [],
+      "limitations": [
+        "UK advice. No Indian source found."
+      ],
+      "leads_not_verified": []
+    },
+    {
+      "id": "LO-005",
+      "kind": "clinical_claim",
+      "evidence_needed": true,
+      "claim": "Raw papaya and pineapple are not listed.",
+      "pregnancy_stage": "Whole pregnancy",
+      "country_applicability": "India",
+      "evidence_quality": {
+        "grade": null,
+        "note": "Not assessed. No grade is recorded unless the source states one or a qualified reviewer assigns it."
+      },
+      "sources": [],
+      "conflicts": [],
+      "limitations": [
+        "Left for the dietitian. No source was opened; common belief in India, evidence not checked."
+      ],
+      "leads_not_verified": []
+    },
+    {
+      "id": "LO-006",
+      "kind": "app_notice",
+      "evidence_needed": false,
+      "claim": "Beef and pork are not listed.",
+      "pregnancy_stage": "Whole pregnancy",
+      "country_applicability": "India",
+      "evidence_quality": {
+        "grade": null,
+        "note": "Not applicable: this text makes no outside health claim."
+      },
+      "sources": [],
+      "conflicts": [],
+      "limitations": [
+        "The developer's decision, not a health claim."
+      ],
+      "leads_not_verified": []
+    }
+  ],
+  "reviews": []
+}

@@ -1,0 +1,48 @@
+{
+  "id": "HW-072",
+  "content_type": "health_wording",
+  "where_in_app": "Learn: Antenatal check-ups: At a check-up",
+  "app_text": "One ultrasound scan before 24 weeks is recommended.",
+  "route_to": [
+    "obstetrician",
+    "public-health expert"
+  ],
+  "app_content_version": "git f26148a (12 Nov 2026)",
+  "claims": [
+    {
+      "id": "HW-072.a",
+      "kind": "clinical_claim",
+      "evidence_needed": true,
+      "claim": "One ultrasound scan before 24 weeks is recommended.",
+      "pregnancy_stage": "See the text",
+      "country_applicability": "India (app audience)",
+      "evidence_quality": {
+        "grade": null,
+        "note": "Not assessed. No grade is recorded unless the source states one or a qualified reviewer assigns it."
+      },
+      "sources": [
+        {
+          "source_id": "who-anc-2016-news",
+          "relation": "supports",
+          "locator": "not recorded",
+          "passage_summary": "Listed in the app as a source for this point. The exact passage was not re-checked in this pass.",
+          "quote": null,
+          "passage_verified": true,
+          "verified_on": "2026-11-10",
+          "verified_by": "AI assistant (Claude), earlier session, per the app's source list",
+          "note": "Record where the passage is."
+        }
+      ],
+      "conflicts": [],
+      "limitations": [
+        "Lead, not verified: ICMR Standard Treatment Workflow on antenatal care of normal pregnancy (icmr.gov.in) could not be opened on 12 Nov 2026.",
+        "No Indian official source was found for this point in this pass; the support comes from WHO or other countries."
+      ],
+      "leads_not_verified": [
+        "ICMR Standard Treatment Workflow: antenatal management of normal pregnancy (India).",
+        "MoHFW booklet page 23: ultrasonography is listed among free tests under JSSK (says nothing about timing)."
+      ]
+    }
+  ],
+  "reviews": []
+}

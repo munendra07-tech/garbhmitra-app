@@ -1,0 +1,15 @@
+# TEMPLATE ONLY. Contains no real secrets.
+#
+# To sign release builds for the Play Store:
+#   1. Copy this file to android/key.properties (same folder, without .example).
+#   2. Replace the values with your own. key.properties is private: it is
+#      blocked from Git and must never be shared or uploaded.
+#   3. Keep the .jks file OUTSIDE the project folder, with two backups
+#      somewhere other than this laptop. If it is lost, you can no longer
+#      sign updates with it.
+#
+# Use forward slashes in the path, even on Windows.
+storeFile=D:/garbhmitra-keys/upload-keystore.jks
+storePassword=YOUR_KEYSTORE_PASSWORD
+keyAlias=upload
+keyPassword=YOUR_KEY_PASSWORD

@@ -1,0 +1,45 @@
+{
+  "id": "HW-052",
+  "content_type": "health_wording",
+  "where_in_app": "Share with family",
+  "app_text": "In an emergency, call {number} or go to the nearest hospital.",
+  "route_to": [
+    "obstetrician",
+    "public-health expert"
+  ],
+  "app_content_version": "git f26148a (12 Nov 2026)",
+  "claims": [
+    {
+      "id": "HW-052.a",
+      "kind": "service_fact",
+      "evidence_needed": true,
+      "claim": "112 is the emergency number to call in India; in an emergency do not wait.",
+      "pregnancy_stage": "See the text",
+      "country_applicability": "India (app audience)",
+      "evidence_quality": {
+        "grade": null,
+        "note": "Not assessed. No grade is recorded unless the source states one or a qualified reviewer assigns it."
+      },
+      "sources": [
+        {
+          "source_id": "ncdc-heat-pregnancy-2026",
+          "relation": "supports",
+          "locator": "Pages 1 and 2",
+          "passage_summary": "Tells mothers to call 112 for immediate medical care.",
+          "quote": null,
+          "passage_verified": true,
+          "verified_on": "2026-11-12",
+          "verified_by": "AI assistant (Claude), extraction only",
+          "note": null
+        }
+      ],
+      "conflicts": [],
+      "limitations": [
+        "Whether 108 and 102 ambulance numbers should also be shown, and whether 112 works in every state, is for the reviewer (question Q2 in the review PDF).",
+        "The one source is a government heat leaflet, not the emergency service's own page."
+      ],
+      "leads_not_verified": []
+    }
+  ],
+  "reviews": []
+}

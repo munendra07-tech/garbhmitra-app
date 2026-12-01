@@ -1,0 +1,56 @@
+{
+  "id": "HW-142",
+  "content_type": "health_wording",
+  "where_in_app": "Food safety note (chicken)",
+  "app_text": "Cook chicken until it is steaming hot all the way through, with no pink meat or blood.",
+  "route_to": [
+    "dietitian",
+    "obstetrician"
+  ],
+  "app_content_version": "git f26148a (12 Nov 2026)",
+  "claims": [
+    {
+      "id": "HW-142.a",
+      "kind": "clinical_claim",
+      "evidence_needed": true,
+      "claim": "Cook chicken until it is steaming hot all the way through, with no pink meat or blood.",
+      "pregnancy_stage": "Whole pregnancy",
+      "country_applicability": "UK (and US for fish) advice; the Indian booklet names the food but gives no safety advice.",
+      "evidence_quality": {
+        "grade": null,
+        "note": "Not assessed. No grade is recorded unless the source states one or a qualified reviewer assigns it."
+      },
+      "sources": [
+        {
+          "source_id": "mohfw-booklet-expecting-mothers",
+          "relation": "context",
+          "locator": "Page 9, Diet during pregnancy",
+          "passage_summary": "Chicken is named as a good source of protein. Nothing is said about how to cook it.",
+          "quote": null,
+          "passage_verified": true,
+          "verified_on": "2026-11-12",
+          "verified_by": "AI assistant (Claude), extraction only",
+          "note": null
+        },
+        {
+          "source_id": "nhs-foods-to-avoid",
+          "relation": "supports",
+          "locator": "not recorded",
+          "passage_summary": "Listed in the app as a source for this point. The exact passage was not re-checked in this pass.",
+          "quote": null,
+          "passage_verified": true,
+          "verified_on": "2026-11-09",
+          "verified_by": "AI assistant (Claude), earlier session, per the app's source list",
+          "note": "Record where the passage is."
+        }
+      ],
+      "conflicts": [],
+      "limitations": [
+        "No Indian official food-safety advice for pregnancy was found for this point; the Indian booklet only names the food as nutritious.",
+        "ICMR-NIN Dietary Guidelines for Indians 2024 may cover this, but it could not be opened and may only be cited, not copied."
+      ],
+      "leads_not_verified": []
+    }
+  ],
+  "reviews": []
+}

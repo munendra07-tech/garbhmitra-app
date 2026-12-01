@@ -1,0 +1,34 @@
+{
+  "id": "HW-015",
+  "content_type": "health_wording",
+  "where_in_app": "Pregnancy timeline",
+  "app_text": "You are about {weeks} weeks and {days} days pregnant.\nEstimated due date: {dueDate}",
+  "route_to": [
+    "obstetrician"
+  ],
+  "app_content_version": "git f26148a (12 Nov 2026)",
+  "claims": [
+    {
+      "id": "HW-015.a",
+      "kind": "clinical_claim",
+      "evidence_needed": true,
+      "claim": "Pregnancy weeks are counted from the first day of the last period; the due date estimate is that date plus 280 days.",
+      "pregnancy_stage": "See the text",
+      "country_applicability": "India (app audience)",
+      "evidence_quality": {
+        "grade": null,
+        "note": "Not assessed. No grade is recorded unless the source states one or a qualified reviewer assigns it."
+      },
+      "sources": [],
+      "conflicts": [],
+      "limitations": [
+        "No source was opened for the 280-day rule in this pass. The app always labels the date as an estimate and tells the woman to follow her doctor's date.",
+        "No Indian official source was found for this point in this pass; the support comes from WHO or other countries."
+      ],
+      "leads_not_verified": [
+        "MoHFW 'Guidelines for Antenatal Care and Skilled Attendance at Birth by ANMs/LHVs/SNs' (2010): the copy could not be opened on 12 Nov 2026."
+      ]
+    }
+  ],
+  "reviews": []
+}

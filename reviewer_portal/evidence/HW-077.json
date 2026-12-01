@@ -1,0 +1,63 @@
+{
+  "id": "HW-077",
+  "content_type": "health_wording",
+  "where_in_app": "Learn: Sleep and rest: Sleeping position",
+  "app_text": "From 28 weeks of pregnancy, go to sleep on your side, not on your back.",
+  "route_to": [
+    "obstetrician",
+    "midwife"
+  ],
+  "claims": [
+    {
+      "id": "HW-077.a",
+      "claim": "From 28 weeks, go to sleep on your side rather than your back.",
+      "pregnancy_stage": "From 28 weeks to birth",
+      "country_applicability": "UK advice verified; an Indian government booklet advises the left side in general. No WHO statement was found.",
+      "evidence_quality": {
+        "grade": null,
+        "note": "Not assessed. No grade is recorded unless the source states one or a qualified reviewer assigns it."
+      },
+      "sources": [
+        {
+          "source_id": "mohfw-booklet-expecting-mothers",
+          "relation": "context",
+          "locator": "Page 12, Rest during pregnancy",
+          "passage_summary": "Advises lying on the left side because it increases blood supply to the baby. It gives no week and does not mention lying on the back.",
+          "quote": null,
+          "passage_verified": true,
+          "verified_on": "2026-11-12",
+          "verified_by": "AI assistant (Claude), extraction only",
+          "note": null
+        },
+        {
+          "source_id": "nhs-tiredness-sleep",
+          "relation": "supports",
+          "locator": "Section on sleeping position",
+          "passage_summary": "After 28 weeks, falling asleep on the back is linked to a higher risk of stillbirth; either side is fine; if you wake on your back, turn over and go back to sleep.",
+          "quote": null,
+          "passage_verified": true,
+          "verified_on": "2026-11-12",
+          "verified_by": "AI assistant (Claude), extraction only",
+          "note": null
+        }
+      ],
+      "conflicts": [],
+      "limitations": [
+        "Only one source opened today, from one country.",
+        "The underlying research is observational (case-control studies); a search summary of a review says it is not yet known whether changing position lowers the risk. The reviewer should confirm.",
+        "The Indian booklet supports side-lying (left) but not the '28 weeks' or 'not on your back' parts.",
+        "The Indian booklet supports side-lying (left) but not the '28 weeks' or 'not on your back' parts.",
+        "The Indian booklet supports side-lying (left) but not the '28 weeks' or 'not on your back' parts."
+      ],
+      "leads_not_verified": [
+        "NICE guideline NG201 evidence review on sleep position (UK): page blocked today.",
+        "MiNESS case-control study (PubMed 29152887): seen in a search summary only.",
+        "Australian stillbirth research centre position statement on side sleeping: seen in a search summary only."
+      ],
+      "kind": "clinical_claim",
+      "evidence_needed": true
+    }
+  ],
+  "app_content_version": "git f26148a (12 Nov 2026)",
+  "reviews": []
+}

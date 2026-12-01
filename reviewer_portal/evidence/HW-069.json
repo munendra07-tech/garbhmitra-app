@@ -1,0 +1,56 @@
+{
+  "id": "HW-069",
+  "content_type": "health_wording",
+  "where_in_app": "Learn: Antenatal check-ups: Free check-ups",
+  "app_text": "On the 9th of every month, designated government health centres give a free check-up to women in the 4th to 9th month of pregnancy. Ask your ASHA or health centre where to go.",
+  "route_to": [
+    "public-health expert"
+  ],
+  "claims": [
+    {
+      "id": "HW-069.a",
+      "claim": "Free antenatal check-up on the 9th of every month at designated government facilities, for women in the 2nd and 3rd trimester (PMSMA).",
+      "pregnancy_stage": "Second and third trimester",
+      "country_applicability": "India only (national government programme).",
+      "evidence_quality": {
+        "grade": null,
+        "note": "Not applicable: this is a description of a government service, not a clinical recommendation."
+      },
+      "sources": [
+        {
+          "source_id": "mohfw-pmsma-site",
+          "relation": "supports",
+          "locator": "About the scheme",
+          "passage_summary": "Free antenatal care for all pregnant women on the 9th of every month, with a minimum package for women in the second or third trimester, at designated government health facilities.",
+          "quote": null,
+          "passage_verified": true,
+          "verified_on": "2026-11-12",
+          "verified_by": "AI assistant (Claude), extraction only",
+          "note": null
+        },
+        {
+          "source_id": "mohfw-cho-mh-2022",
+          "relation": "supports",
+          "locator": "Page 12 (4.1.1.1) and page 15 (5.4)",
+          "passage_summary": "Women in the second and third trimester should attend at least one PMSMA clinic; services are given on the 9th day of every month.",
+          "quote": null,
+          "passage_verified": true,
+          "verified_on": "2026-11-12",
+          "verified_by": "AI assistant (Claude), extraction only",
+          "note": null
+        }
+      ],
+      "conflicts": [],
+      "limitations": [
+        "Both sources are the same ministry, so this counts as ONE independent source.",
+        "The sources say 'second and third trimester'; the app says '4th to 9th month'. The reviewer should confirm this conversion.",
+        "Whether every designated centre runs the clinic every month was not checked."
+      ],
+      "leads_not_verified": [],
+      "kind": "service_fact",
+      "evidence_needed": true
+    }
+  ],
+  "app_content_version": "git f26148a (12 Nov 2026)",
+  "reviews": []
+}

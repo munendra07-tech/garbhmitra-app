@@ -1,0 +1,32 @@
+{
+  "id": "HW-160",
+  "content_type": "health_wording",
+  "where_in_app": "My Anganwadi ration",
+  "app_text": "Ask your Anganwadi worker: What will I get this month? On which days? Which papers do I need?",
+  "route_to": [
+    "public-health expert",
+    "dietitian"
+  ],
+  "app_content_version": "git f26148a (12 Nov 2026)",
+  "claims": [
+    {
+      "id": "HW-160.a",
+      "kind": "app_notice",
+      "evidence_needed": false,
+      "claim": "A notice about what the app does or does not do, or an instruction to follow the woman's own doctor. It makes no outside health claim.",
+      "pregnancy_stage": "Not applicable",
+      "country_applicability": "Not applicable",
+      "evidence_quality": {
+        "grade": null,
+        "note": "Not applicable: this text makes no outside health claim."
+      },
+      "sources": [],
+      "conflicts": [],
+      "limitations": [
+        "Wording about what the app is and is not. The reviewer should confirm it is clear and does not overpromise."
+      ],
+      "leads_not_verified": []
+    }
+  ],
+  "reviews": []
+}

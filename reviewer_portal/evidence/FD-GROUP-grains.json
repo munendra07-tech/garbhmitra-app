@@ -1,0 +1,97 @@
+{
+  "id": "FD-GROUP-grains",
+  "content_type": "food_list",
+  "where_in_app": "Food list: Grains and millets",
+  "app_text": "12 foods listed by name only (FD-001 to FD-012). The app gives no portions, nutrients or health claims.",
+  "route_to": [
+    "dietitian"
+  ],
+  "app_content_version": "git f26148a (12 Nov 2026)",
+  "entries": [
+    {
+      "id": "FD-001",
+      "text": "Rice"
+    },
+    {
+      "id": "FD-002",
+      "text": "Wheat roti (chapati)"
+    },
+    {
+      "id": "FD-003",
+      "text": "Ragi (finger millet)"
+    },
+    {
+      "id": "FD-004",
+      "text": "Jowar (sorghum)"
+    },
+    {
+      "id": "FD-005",
+      "text": "Bajra (pearl millet)"
+    },
+    {
+      "id": "FD-006",
+      "text": "Maize (makka)"
+    },
+    {
+      "id": "FD-007",
+      "text": "Rice flakes (poha)"
+    },
+    {
+      "id": "FD-008",
+      "text": "Brown rice"
+    },
+    {
+      "id": "FD-009",
+      "text": "Semolina (rava, sooji)"
+    },
+    {
+      "id": "FD-010",
+      "text": "Barley (jau)"
+    },
+    {
+      "id": "FD-011",
+      "text": "Little millet (samai, kutki)"
+    },
+    {
+      "id": "FD-012",
+      "text": "Kodo millet (varagu)"
+    }
+  ],
+  "claims": [
+    {
+      "id": "FD-GROUP-grains.a",
+      "kind": "list_entry",
+      "evidence_needed": false,
+      "claim": "These foods are suitable to LIST as everyday foods for pregnant women in India (a list, not a recommendation).",
+      "pregnancy_stage": "Whole pregnancy",
+      "country_applicability": "India",
+      "evidence_quality": {
+        "grade": null,
+        "note": "Not applicable: this text makes no outside health claim."
+      },
+      "sources": [
+        {
+          "source_id": "mohfw-booklet-expecting-mothers",
+          "relation": "context",
+          "locator": "Pages 9 and 10, Diet during pregnancy",
+          "passage_summary": "Cereals and whole grains are named as part of the diet in pregnancy.",
+          "quote": null,
+          "passage_verified": true,
+          "verified_on": "2026-11-12",
+          "verified_by": "AI assistant (Claude), extraction only",
+          "note": null
+        }
+      ],
+      "conflicts": [],
+      "limitations": [
+        "The booklet names food groups, not each food. Each food on the list still needs the dietitian's yes or no.",
+        "Regional suitability, allergies and medical diets are not covered.",
+        "Food names and IFCT 2017 codes are references only; no NIN data is stored (permission not received)."
+      ],
+      "leads_not_verified": [
+        "ICMR-NIN Dietary Guidelines for Indians 2024, Guideline 2 (pregnancy): cite only; could not be opened."
+      ]
+    }
+  ],
+  "reviews": []
+}

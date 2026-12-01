@@ -1,0 +1,129 @@
+{
+  "id": "FD-GROUP-vegetables",
+  "content_type": "food_list",
+  "where_in_app": "Food list: Other vegetables",
+  "app_text": "20 foods listed by name only (FD-036 to FD-055). The app gives no portions, nutrients or health claims.",
+  "route_to": [
+    "dietitian"
+  ],
+  "app_content_version": "git f26148a (12 Nov 2026)",
+  "entries": [
+    {
+      "id": "FD-036",
+      "text": "Carrot"
+    },
+    {
+      "id": "FD-037",
+      "text": "Pumpkin"
+    },
+    {
+      "id": "FD-038",
+      "text": "Bottle gourd (lauki)"
+    },
+    {
+      "id": "FD-039",
+      "text": "Brinjal (baingan)"
+    },
+    {
+      "id": "FD-040",
+      "text": "Ladies finger (bhindi)"
+    },
+    {
+      "id": "FD-041",
+      "text": "Tomato"
+    },
+    {
+      "id": "FD-042",
+      "text": "Cauliflower"
+    },
+    {
+      "id": "FD-043",
+      "text": "French beans"
+    },
+    {
+      "id": "FD-044",
+      "text": "Cluster beans (gawar)"
+    },
+    {
+      "id": "FD-045",
+      "text": "Drumstick (moringa pods)"
+    },
+    {
+      "id": "FD-046",
+      "text": "Ridge gourd (turai)"
+    },
+    {
+      "id": "FD-047",
+      "text": "Bitter gourd (karela)"
+    },
+    {
+      "id": "FD-048",
+      "text": "Ash gourd"
+    },
+    {
+      "id": "FD-049",
+      "text": "Green peas"
+    },
+    {
+      "id": "FD-050",
+      "text": "Raw banana (plantain)"
+    },
+    {
+      "id": "FD-051",
+      "text": "Ivy gourd (tindora, kovai)"
+    },
+    {
+      "id": "FD-052",
+      "text": "Beetroot"
+    },
+    {
+      "id": "FD-053",
+      "text": "Potato"
+    },
+    {
+      "id": "FD-054",
+      "text": "Sweet potato (shakarkandi)"
+    },
+    {
+      "id": "FD-055",
+      "text": "Elephant yam (suran)"
+    }
+  ],
+  "claims": [
+    {
+      "id": "FD-GROUP-vegetables.a",
+      "kind": "list_entry",
+      "evidence_needed": false,
+      "claim": "These foods are suitable to LIST as everyday foods for pregnant women in India (a list, not a recommendation).",
+      "pregnancy_stage": "Whole pregnancy",
+      "country_applicability": "India",
+      "evidence_quality": {
+        "grade": null,
+        "note": "Not applicable: this text makes no outside health claim."
+      },
+      "sources": [
+        {
+          "source_id": "mohfw-booklet-expecting-mothers",
+          "relation": "context",
+          "locator": "Pages 9 and 10, Diet during pregnancy",
+          "passage_summary": "Fresh, seasonal, locally grown vegetables are advised.",
+          "quote": null,
+          "passage_verified": true,
+          "verified_on": "2026-11-12",
+          "verified_by": "AI assistant (Claude), extraction only",
+          "note": null
+        }
+      ],
+      "conflicts": [],
+      "limitations": [
+        "The booklet names food groups, not each food. Each food on the list still needs the dietitian's yes or no.",
+        "Regional suitability, allergies and medical diets are not covered.",
+        "Food names and IFCT 2017 codes are references only; no NIN data is stored (permission not received)."
+      ],
+      "leads_not_verified": [
+        "ICMR-NIN Dietary Guidelines for Indians 2024, Guideline 2 (pregnancy): cite only; could not be opened."
+      ]
+    }
+  ],
+  "reviews": []
+}

@@ -1,0 +1,30 @@
+{
+  "id": "HW-115",
+  "content_type": "health_wording",
+  "where_in_app": "Learn: Staying active: heading",
+  "app_text": "Stay safe",
+  "route_to": [
+    "obstetrician",
+    "midwife"
+  ],
+  "app_content_version": "git f26148a (12 Nov 2026)",
+  "claims": [
+    {
+      "id": "HW-115.a",
+      "kind": "label",
+      "evidence_needed": false,
+      "claim": "A heading or field label. It makes no health claim.",
+      "pregnancy_stage": "Not applicable",
+      "country_applicability": "Not applicable",
+      "evidence_quality": {
+        "grade": null,
+        "note": "Not applicable: this text makes no outside health claim."
+      },
+      "sources": [],
+      "conflicts": [],
+      "limitations": [],
+      "leads_not_verified": []
+    }
+  ],
+  "reviews": []
+}

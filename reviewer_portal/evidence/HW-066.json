@@ -1,0 +1,53 @@
+{
+  "id": "HW-066",
+  "content_type": "health_wording",
+  "where_in_app": "Learn: Antenatal check-ups: When to start",
+  "app_text": "Go for your first check-up as early as you can, ideally in the first 12 weeks of pregnancy.",
+  "route_to": [
+    "obstetrician",
+    "public-health expert"
+  ],
+  "app_content_version": "git f26148a (12 Nov 2026)",
+  "claims": [
+    {
+      "id": "HW-066.a",
+      "kind": "clinical_claim",
+      "evidence_needed": true,
+      "claim": "Go for your first check-up as early as you can, ideally in the first 12 weeks of pregnancy.",
+      "pregnancy_stage": "See the text",
+      "country_applicability": "India (app audience)",
+      "evidence_quality": {
+        "grade": null,
+        "note": "Not assessed. No grade is recorded unless the source states one or a qualified reviewer assigns it."
+      },
+      "sources": [
+        {
+          "source_id": "mohfw-booklet-expecting-mothers",
+          "relation": "supports",
+          "locator": "Page 4, Registration",
+          "passage_summary": "First check-up as soon as the period is missed or within the first three months.",
+          "quote": null,
+          "passage_verified": true,
+          "verified_on": "2026-11-12",
+          "verified_by": "AI assistant (Claude), extraction only",
+          "note": null
+        },
+        {
+          "source_id": "who-anc-2016-news",
+          "relation": "supports",
+          "locator": "News release",
+          "passage_summary": "First contact within the first 12 weeks of pregnancy.",
+          "quote": null,
+          "passage_verified": true,
+          "verified_on": "2026-11-12",
+          "verified_by": "AI assistant (Claude), extraction only",
+          "note": null
+        }
+      ],
+      "conflicts": [],
+      "limitations": [],
+      "leads_not_verified": []
+    }
+  ],
+  "reviews": []
+}

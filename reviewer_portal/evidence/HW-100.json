@@ -1,0 +1,66 @@
+{
+  "id": "HW-100",
+  "content_type": "health_wording",
+  "where_in_app": "Learn: Staying active: Why stay active",
+  "app_text": "Studies have not found harm to mother or baby from moderate activity.",
+  "route_to": [
+    "obstetrician",
+    "midwife"
+  ],
+  "app_content_version": "git f26148a (12 Nov 2026)",
+  "claims": [
+    {
+      "id": "HW-100.a",
+      "kind": "clinical_claim",
+      "evidence_needed": true,
+      "claim": "Studies have not found harm to mother or baby from moderate activity.",
+      "pregnancy_stage": "See the text",
+      "country_applicability": "India (app audience)",
+      "evidence_quality": {
+        "grade": null,
+        "note": "Not assessed. No grade is recorded unless the source states one or a qualified reviewer assigns it."
+      },
+      "sources": [
+        {
+          "source_id": "who-pa-factsheet",
+          "relation": "supports",
+          "locator": "Fact sheet, pregnancy paragraph",
+          "passage_summary": "States that physical activity has no adverse effect on birthweight and no increased risk of stillbirth.",
+          "quote": null,
+          "passage_verified": true,
+          "verified_on": "2026-11-12",
+          "verified_by": "AI assistant (Claude), extraction only",
+          "note": null
+        },
+        {
+          "source_id": "who-pa-2020",
+          "relation": "supports",
+          "locator": "not recorded",
+          "passage_summary": "Listed in the app as read on 10 Nov 2026. The guideline PDF was not re-opened, so the passage is not confirmed.",
+          "quote": null,
+          "passage_verified": false,
+          "verified_on": null,
+          "verified_by": null,
+          "note": null
+        },
+        {
+          "source_id": "uk-cmo-pregnancy-pa",
+          "relation": "supports",
+          "locator": "not recorded",
+          "passage_summary": "Listed in the app as a source for this point. The exact passage was not re-checked in this pass.",
+          "quote": null,
+          "passage_verified": true,
+          "verified_on": "2026-11-10",
+          "verified_by": "AI assistant (Claude), earlier session, per the app's source list",
+          "note": "Record where the passage is."
+        }
+      ],
+      "conflicts": [],
+      "limitations": [
+        "No Indian official source was found for this point in this pass; the support comes from WHO or other countries."
+      ],
+      "leads_not_verified": []
+    }
+  ],
+  "reviews": []
+}

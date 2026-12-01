@@ -1,0 +1,29 @@
+{
+  "id": "HW-054",
+  "content_type": "health_wording",
+  "where_in_app": "Health note shown in Telugu and Hindi",
+  "app_text": "The health information on this screen has not yet been checked in this language by a qualified health worker. If anything is unclear, ask your doctor, nurse or ASHA worker, or switch to English in My data.",
+  "route_to": [
+    "obstetrician"
+  ],
+  "app_content_version": "git f26148a (12 Nov 2026)",
+  "claims": [
+    {
+      "id": "HW-054.a",
+      "kind": "app_notice",
+      "evidence_needed": false,
+      "claim": "A notice about what the app does or does not do, or an instruction to follow the woman's own doctor. It makes no outside health claim.",
+      "pregnancy_stage": "Not applicable",
+      "country_applicability": "Not applicable",
+      "evidence_quality": {
+        "grade": null,
+        "note": "Not applicable: this text makes no outside health claim."
+      },
+      "sources": [],
+      "conflicts": [],
+      "limitations": [],
+      "leads_not_verified": []
+    }
+  ],
+  "reviews": []
+}

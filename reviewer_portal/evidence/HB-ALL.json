@@ -1,0 +1,114 @@
+{
+  "id": "HB-ALL",
+  "content_type": "hospital_bag",
+  "where_in_app": "Hospital bag: suggested items",
+  "app_text": "14 suggested items for the hospital bag, for the mother and the baby.",
+  "route_to": [
+    "midwife",
+    "obstetrician"
+  ],
+  "app_content_version": "git f26148a (12 Nov 2026)",
+  "entries": [
+    {
+      "id": "HB-001",
+      "text": "Mother and Child Protection (MCP) card, and any reports or papers from your check-ups"
+    },
+    {
+      "id": "HB-002",
+      "text": "An identity card, and any scheme or insurance card you have"
+    },
+    {
+      "id": "HB-003",
+      "text": "Medicines your doctor gave you, in their packets, with the prescription"
+    },
+    {
+      "id": "HB-004",
+      "text": "Some money for travel and food"
+    },
+    {
+      "id": "HB-005",
+      "text": "Mobile phone and charger"
+    },
+    {
+      "id": "HB-006",
+      "text": "Important phone numbers written on paper"
+    },
+    {
+      "id": "HB-007",
+      "text": "Loose, comfortable clothes that open at the front"
+    },
+    {
+      "id": "HB-008",
+      "text": "Sanitary pads"
+    },
+    {
+      "id": "HB-009",
+      "text": "Soap, towel, toothbrush, comb and slippers"
+    },
+    {
+      "id": "HB-010",
+      "text": "A water bottle"
+    },
+    {
+      "id": "HB-011",
+      "text": "Soft, clean cotton clothes for the baby"
+    },
+    {
+      "id": "HB-012",
+      "text": "Soft clean cloths or a blanket to wrap the baby"
+    },
+    {
+      "id": "HB-013",
+      "text": "A cap and socks for the baby"
+    },
+    {
+      "id": "HB-014",
+      "text": "Clean cloth nappies or diapers"
+    }
+  ],
+  "claims": [
+    {
+      "id": "HB-ALL.a",
+      "kind": "list_entry",
+      "evidence_needed": false,
+      "claim": "These items are sensible to suggest for a hospital birth in India.",
+      "pregnancy_stage": "Late pregnancy and birth",
+      "country_applicability": "India",
+      "evidence_quality": {
+        "grade": null,
+        "note": "Not applicable: this text makes no outside health claim."
+      },
+      "sources": [
+        {
+          "source_id": "mohfw-booklet-expecting-mothers",
+          "relation": "context",
+          "locator": "Pages 3 and 13",
+          "passage_summary": "Carry the MCH card to the place of delivery; arrange money and transport beforehand. The booklet has no bag list.",
+          "quote": null,
+          "passage_verified": true,
+          "verified_on": "2026-11-12",
+          "verified_by": "AI assistant (Claude), extraction only",
+          "note": null
+        },
+        {
+          "source_id": "mohfw-booklet-expecting-mothers",
+          "relation": "context",
+          "locator": "Page 23, JSSK",
+          "passage_summary": "In government hospitals delivery, medicines, tests, food during the stay and transport are free under JSSK.",
+          "quote": null,
+          "passage_verified": true,
+          "verified_on": "2026-11-12",
+          "verified_by": "AI assistant (Claude), extraction only",
+          "note": null
+        }
+      ],
+      "conflicts": [],
+      "limitations": [
+        "The list was drafted by the AI assistant; no Indian official bag list was found.",
+        "Hospitals differ in what they provide; the app tells women to follow their hospital."
+      ],
+      "leads_not_verified": []
+    }
+  ],
+  "reviews": []
+}

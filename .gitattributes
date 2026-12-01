@@ -1,0 +1,2 @@
+*.pdf binary
+docs/translations/*.json text eol=lf

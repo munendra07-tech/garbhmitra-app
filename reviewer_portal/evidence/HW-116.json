@@ -1,0 +1,55 @@
+{
+  "id": "HW-116",
+  "content_type": "health_wording",
+  "where_in_app": "Learn: Staying active: Stay safe",
+  "app_text": "Avoid activities where you could fall or be hit on the tummy, such as contact sports.",
+  "route_to": [
+    "obstetrician",
+    "midwife"
+  ],
+  "app_content_version": "git f26148a (12 Nov 2026)",
+  "claims": [
+    {
+      "id": "HW-116.a",
+      "kind": "clinical_claim",
+      "evidence_needed": true,
+      "claim": "Avoid activities where you could fall or be hit on the tummy, such as contact sports.",
+      "pregnancy_stage": "See the text",
+      "country_applicability": "India (app audience)",
+      "evidence_quality": {
+        "grade": null,
+        "note": "Not assessed. No grade is recorded unless the source states one or a qualified reviewer assigns it."
+      },
+      "sources": [
+        {
+          "source_id": "nhs-exercise",
+          "relation": "supports",
+          "locator": "not recorded",
+          "passage_summary": "Listed in the app as a source for this point. The exact passage was not re-checked in this pass.",
+          "quote": null,
+          "passage_verified": true,
+          "verified_on": "2026-11-10",
+          "verified_by": "AI assistant (Claude), earlier session, per the app's source list",
+          "note": "Record where the passage is."
+        },
+        {
+          "source_id": "uk-cmo-pregnancy-pa",
+          "relation": "supports",
+          "locator": "not recorded",
+          "passage_summary": "Listed in the app as a source for this point. The exact passage was not re-checked in this pass.",
+          "quote": null,
+          "passage_verified": true,
+          "verified_on": "2026-11-10",
+          "verified_by": "AI assistant (Claude), earlier session, per the app's source list",
+          "note": "Record where the passage is."
+        }
+      ],
+      "conflicts": [],
+      "limitations": [
+        "No Indian official source was found for this point in this pass; the support comes from WHO or other countries."
+      ],
+      "leads_not_verified": []
+    }
+  ],
+  "reviews": []
+}

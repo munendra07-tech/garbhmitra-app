@@ -1,0 +1,57 @@
+{
+  "id": "HW-147",
+  "content_type": "health_wording",
+  "where_in_app": "Warning signs: list not added yet",
+  "app_text": "The list of warning signs has not been added to this app yet. Please ask your doctor or health worker which signs you should watch for in your pregnancy.",
+  "route_to": [
+    "obstetrician",
+    "public-health expert"
+  ],
+  "app_content_version": "git f26148a (12 Nov 2026)",
+  "claims": [
+    {
+      "id": "HW-147.a",
+      "kind": "placeholder",
+      "evidence_needed": false,
+      "claim": "Placeholder text. Real content has still to be written and reviewed.",
+      "pregnancy_stage": "Not applicable",
+      "country_applicability": "Not applicable",
+      "evidence_quality": {
+        "grade": null,
+        "note": "Not applicable: this text makes no outside health claim."
+      },
+      "sources": [
+        {
+          "source_id": "mohfw-booklet-expecting-mothers",
+          "relation": "context",
+          "locator": "Pages 14 and 15, Danger signals",
+          "passage_summary": "An Indian official list of danger signals in pregnancy and labour exists, with where to go for each.",
+          "quote": null,
+          "passage_verified": true,
+          "verified_on": "2026-11-12",
+          "verified_by": "AI assistant (Claude), extraction only",
+          "note": null
+        },
+        {
+          "source_id": "ncdc-heat-pregnancy-2026",
+          "relation": "context",
+          "locator": "Page 2, Danger signs in mothers",
+          "passage_summary": "An Indian official list of heat danger signs in pregnant women exists.",
+          "quote": null,
+          "passage_verified": true,
+          "verified_on": "2026-11-12",
+          "verified_by": "AI assistant (Claude), extraction only",
+          "note": null
+        }
+      ],
+      "conflicts": [],
+      "limitations": [
+        "The warning-signs list is deliberately empty. The Indian official lists above are for the reviewer to draw on; the AI has not drafted a list."
+      ],
+      "leads_not_verified": [
+        "MCP card 2018 danger signs (file could not be opened on 12 Nov 2026)."
+      ]
+    }
+  ],
+  "reviews": []
+}

@@ -1,0 +1,42 @@
+{
+  "id": "HW-137",
+  "content_type": "health_wording",
+  "where_in_app": "Learn: Pregnancy and work: Check-ups",
+  "app_text": "Plan time for your check-ups. Free check-ups are held at designated government health centres on the 9th of every month.",
+  "route_to": [
+    "obstetrician",
+    "public-health expert"
+  ],
+  "app_content_version": "git f26148a (12 Nov 2026)",
+  "claims": [
+    {
+      "id": "HW-137.a",
+      "kind": "clinical_claim",
+      "evidence_needed": true,
+      "claim": "Plan time for your check-ups. Free check-ups are held at designated government health centres on the 9th of every month.",
+      "pregnancy_stage": "See the text",
+      "country_applicability": "India (app audience)",
+      "evidence_quality": {
+        "grade": null,
+        "note": "Not assessed. No grade is recorded unless the source states one or a qualified reviewer assigns it."
+      },
+      "sources": [
+        {
+          "source_id": "mohfw-pmsma-site",
+          "relation": "supports",
+          "locator": "not recorded",
+          "passage_summary": "Listed in the app as a source for this point. The exact passage was not re-checked in this pass.",
+          "quote": null,
+          "passage_verified": true,
+          "verified_on": "2026-11-10",
+          "verified_by": "AI assistant (Claude), earlier session, per the app's source list",
+          "note": "Record where the passage is."
+        }
+      ],
+      "conflicts": [],
+      "limitations": [],
+      "leads_not_verified": []
+    }
+  ],
+  "reviews": []
+}

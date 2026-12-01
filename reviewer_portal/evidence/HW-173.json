@@ -1,0 +1,49 @@
+{
+  "id": "HW-173",
+  "content_type": "health_wording",
+  "where_in_app": "My Anganwadi ration",
+  "app_text": "The page says the meal is eaten at the Anganwadi centre and is not taken home.",
+  "route_to": [
+    "public-health expert",
+    "dietitian"
+  ],
+  "app_content_version": "git f26148a (12 Nov 2026)",
+  "claims": [
+    {
+      "id": "HW-173.a",
+      "kind": "service_fact",
+      "evidence_needed": true,
+      "claim": "Committee duties: ensure no beneficiary carries the meal home or lets another family member eat it; the page says the earlier take-home ration was too meagre and shared by the family.",
+      "pregnancy_stage": "Whole pregnancy and breastfeeding",
+      "country_applicability": "Telangana only; the page is undated.",
+      "evidence_quality": {
+        "grade": null,
+        "note": "Not applicable: this describes a government service, not a clinical recommendation."
+      },
+      "sources": [
+        {
+          "source_id": "ts-wdcw-arogya-lakshmi",
+          "relation": "supports",
+          "locator": "Food model table, menu and implementation paragraphs",
+          "passage_summary": "Committee duties: ensure no beneficiary carries the meal home or lets another family member eat it; the page says the earlier take-home ration was too meagre and shared by the family.",
+          "quote": null,
+          "passage_verified": true,
+          "verified_on": "2026-11-13",
+          "verified_by": "AI assistant (Claude), extraction only",
+          "note": null
+        }
+      ],
+      "conflicts": [],
+      "limitations": [
+        "One official web page; it is the only source for this point.",
+        "The page has no date or G.O. number, so it is not known whether the food model is still current.",
+        "The page contradicts itself on milk (25 days with curd on 5 days, but '30 days' in the overview).",
+        "The page also names iron and folic acid tablets. That is a medicine, so the app does not repeat it."
+      ],
+      "leads_not_verified": [
+        "Current Telangana WDCW operational guidelines or G.O. for Arogya Lakshmi (2025-26): not found."
+      ]
+    }
+  ],
+  "reviews": []
+}

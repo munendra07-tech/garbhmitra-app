@@ -1,0 +1,175 @@
+{
+  "id": "ML-ALL",
+  "content_type": "meal_ideas",
+  "where_in_app": "Meal ideas from foods at home",
+  "app_text": "35 everyday meal ideas, shown by name with the listed foods each one uses. No portions, no diet plan, no health claims.",
+  "route_to": [
+    "dietitian"
+  ],
+  "app_content_version": "git f26148a (12 Nov 2026)",
+  "entries": [
+    {
+      "id": "ML-001",
+      "text": "Dal-chawal (uses: Rice, Toor dal)"
+    },
+    {
+      "id": "ML-002",
+      "text": "Moong dal khichdi (uses: Rice, Moong dal)"
+    },
+    {
+      "id": "ML-003",
+      "text": "Rajma-chawal (uses: Rajma (kidney beans), Rice)"
+    },
+    {
+      "id": "ML-004",
+      "text": "Curd rice (uses: Rice, Curd (dahi))"
+    },
+    {
+      "id": "ML-005",
+      "text": "Palak sabzi with roti (uses: Palak (spinach), Wheat roti (chapati))"
+    },
+    {
+      "id": "ML-006",
+      "text": "Chana curry with roti (uses: Chana (chickpeas), Wheat roti (chapati))"
+    },
+    {
+      "id": "ML-007",
+      "text": "Pumpkin sabzi with roti (uses: Pumpkin, Wheat roti (chapati))"
+    },
+    {
+      "id": "ML-008",
+      "text": "Lauki dal with rice (uses: Bottle gourd (lauki), Toor dal, Rice)"
+    },
+    {
+      "id": "ML-009",
+      "text": "Moong dal with carrot (uses: Moong dal, Carrot)"
+    },
+    {
+      "id": "ML-010",
+      "text": "Ragi roti with dal (uses: Ragi (finger millet), Toor dal)"
+    },
+    {
+      "id": "ML-011",
+      "text": "Jowar bhakri with methi sabzi (uses: Jowar (sorghum), Methi (fenugreek leaves))"
+    },
+    {
+      "id": "ML-012",
+      "text": "Bajra roti with curd (uses: Bajra (pearl millet), Curd (dahi))"
+    },
+    {
+      "id": "ML-013",
+      "text": "Banana with curd (uses: Banana, Curd (dahi))"
+    },
+    {
+      "id": "ML-014",
+      "text": "Egg curry with rice (uses: Egg, fully cooked, Rice)"
+    },
+    {
+      "id": "ML-015",
+      "text": "Egg bhurji with roti (uses: Egg, fully cooked, Wheat roti (chapati))"
+    },
+    {
+      "id": "ML-016",
+      "text": "Masoor dal with rice (uses: Masoor dal, Rice)"
+    },
+    {
+      "id": "ML-017",
+      "text": "Drumstick sambar with rice (uses: Toor dal, Drumstick (moringa pods), Rice)"
+    },
+    {
+      "id": "ML-018",
+      "text": "Poha with peas (uses: Rice flakes (poha), Green peas)"
+    },
+    {
+      "id": "ML-019",
+      "text": "Vegetable upma (uses: Semolina (rava, sooji), Carrot)"
+    },
+    {
+      "id": "ML-020",
+      "text": "Sarson ka saag with makki roti (uses: Mustard leaves (sarson), Maize (makka))"
+    },
+    {
+      "id": "ML-021",
+      "text": "Aloo-matar with roti (uses: Potato, Green peas, Wheat roti (chapati))"
+    },
+    {
+      "id": "ML-022",
+      "text": "Bhindi sabzi with roti (uses: Ladies finger (bhindi), Wheat roti (chapati))"
+    },
+    {
+      "id": "ML-023",
+      "text": "Baingan sabzi with jowar bhakri (uses: Brinjal (baingan), Jowar (sorghum))"
+    },
+    {
+      "id": "ML-024",
+      "text": "Horse gram (kulthi) dal with rice (uses: Horse gram (kulthi), Rice)"
+    },
+    {
+      "id": "ML-025",
+      "text": "Lobia curry with rice (uses: Lobia (cowpea), Rice)"
+    },
+    {
+      "id": "ML-026",
+      "text": "Palak paneer with roti (uses: Palak (spinach), Paneer, Wheat roti (chapati))"
+    },
+    {
+      "id": "ML-027",
+      "text": "Ragi porridge with milk (uses: Ragi (finger millet), Boiled milk)"
+    },
+    {
+      "id": "ML-028",
+      "text": "Chicken curry with rice (uses: Chicken, Rice)"
+    },
+    {
+      "id": "ML-029",
+      "text": "Chicken curry with roti (uses: Chicken, Wheat roti (chapati))"
+    },
+    {
+      "id": "ML-030",
+      "text": "Rohu fish curry with rice (uses: Rohu, Rice)"
+    },
+    {
+      "id": "ML-031",
+      "text": "Sardine (mathi) curry with rice (uses: Sardine (mathi, tarli), Rice)"
+    },
+    {
+      "id": "ML-032",
+      "text": "Bangda fish curry with rice (uses: Indian mackerel (bangda, ayala), Rice)"
+    },
+    {
+      "id": "ML-033",
+      "text": "Prawn curry with rice (uses: Prawns, Rice)"
+    },
+    {
+      "id": "ML-034",
+      "text": "Mutton curry with roti (uses: Goat meat (mutton), Wheat roti (chapati))"
+    },
+    {
+      "id": "ML-035",
+      "text": "Egg curry with palak and rice (uses: Egg, fully cooked, Palak (spinach), Rice)"
+    }
+  ],
+  "claims": [
+    {
+      "id": "ML-ALL.a",
+      "kind": "list_entry",
+      "evidence_needed": false,
+      "claim": "These are ordinary Indian dishes made only from foods on the app's food list; they are ideas, not advice.",
+      "pregnancy_stage": "Whole pregnancy",
+      "country_applicability": "India",
+      "evidence_quality": {
+        "grade": null,
+        "note": "Not applicable: this text makes no outside health claim."
+      },
+      "sources": [],
+      "conflicts": [],
+      "limitations": [
+        "Written by the AI assistant from common knowledge of Indian cooking; no source.",
+        "Cooking safety (well-cooked eggs, meat, fish) depends on the food-safety notes HW-140 to HW-144.",
+        "Not suitable as-is for women on a medical diet; the app says to follow the doctor or dietitian."
+      ],
+      "leads_not_verified": []
+    }
+  ],
+  "reviews": []
+}

@@ -1,0 +1,29 @@
+{
+  "id": "HW-139",
+  "content_type": "health_wording",
+  "where_in_app": "Learn: Questions to ask your doctor",
+  "app_text": "Demo text only. Doctor-reviewed information on this topic will appear here.",
+  "route_to": [
+    "obstetrician"
+  ],
+  "app_content_version": "git f26148a (12 Nov 2026)",
+  "claims": [
+    {
+      "id": "HW-139.a",
+      "kind": "placeholder",
+      "evidence_needed": false,
+      "claim": "Placeholder text. Real content has still to be written and reviewed.",
+      "pregnancy_stage": "Not applicable",
+      "country_applicability": "Not applicable",
+      "evidence_quality": {
+        "grade": null,
+        "note": "Not applicable: this text makes no outside health claim."
+      },
+      "sources": [],
+      "conflicts": [],
+      "limitations": [],
+      "leads_not_verified": []
+    }
+  ],
+  "reviews": []
+}

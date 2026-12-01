@@ -1,0 +1,101 @@
+{
+  "id": "FD-GROUP-fish",
+  "content_type": "food_list",
+  "where_in_app": "Food list: Fish and seafood",
+  "app_text": "13 foods listed by name only (FD-080 to FD-092). The app gives no portions, nutrients or health claims.",
+  "route_to": [
+    "dietitian"
+  ],
+  "app_content_version": "git f26148a (12 Nov 2026)",
+  "entries": [
+    {
+      "id": "FD-080",
+      "text": "Rohu"
+    },
+    {
+      "id": "FD-081",
+      "text": "Catla"
+    },
+    {
+      "id": "FD-082",
+      "text": "Hilsa (ilish)"
+    },
+    {
+      "id": "FD-083",
+      "text": "Indian mackerel (bangda, ayala)"
+    },
+    {
+      "id": "FD-084",
+      "text": "Sardine (mathi, tarli)"
+    },
+    {
+      "id": "FD-085",
+      "text": "Pomfret"
+    },
+    {
+      "id": "FD-086",
+      "text": "Mullet"
+    },
+    {
+      "id": "FD-087",
+      "text": "Tilapia"
+    },
+    {
+      "id": "FD-088",
+      "text": "Bombay duck (bombil)"
+    },
+    {
+      "id": "FD-089",
+      "text": "Pearl spot (karimeen)"
+    },
+    {
+      "id": "FD-090",
+      "text": "Anchovy (natholi)"
+    },
+    {
+      "id": "FD-091",
+      "text": "Prawns"
+    },
+    {
+      "id": "FD-092",
+      "text": "Crab"
+    }
+  ],
+  "claims": [
+    {
+      "id": "FD-GROUP-fish.a",
+      "kind": "list_entry",
+      "evidence_needed": false,
+      "claim": "These foods are suitable to LIST as everyday foods for pregnant women in India (a list, not a recommendation).",
+      "pregnancy_stage": "Whole pregnancy",
+      "country_applicability": "India",
+      "evidence_quality": {
+        "grade": null,
+        "note": "Not applicable: this text makes no outside health claim."
+      },
+      "sources": [
+        {
+          "source_id": "mohfw-booklet-expecting-mothers",
+          "relation": "context",
+          "locator": "Pages 9 and 10, Diet during pregnancy",
+          "passage_summary": "Fish is named as a source of protein for non-vegetarians.",
+          "quote": null,
+          "passage_verified": true,
+          "verified_on": "2026-11-12",
+          "verified_by": "AI assistant (Claude), extraction only",
+          "note": null
+        }
+      ],
+      "conflicts": [],
+      "limitations": [
+        "The booklet names food groups, not each food. Each food on the list still needs the dietitian's yes or no.",
+        "Regional suitability, allergies and medical diets are not covered.",
+        "Food names and IFCT 2017 codes are references only; no NIN data is stored (permission not received)."
+      ],
+      "leads_not_verified": [
+        "ICMR-NIN Dietary Guidelines for Indians 2024, Guideline 2 (pregnancy): cite only; could not be opened."
+      ]
+    }
+  ],
+  "reviews": []
+}

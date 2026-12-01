@@ -1,0 +1,42 @@
+{
+  "id": "HW-097",
+  "content_type": "health_wording",
+  "where_in_app": "Learn: Staying active: Your doctor's advice comes first",
+  "app_text": "The points below are for women with a healthy pregnancy.",
+  "route_to": [
+    "obstetrician",
+    "midwife"
+  ],
+  "app_content_version": "git f26148a (12 Nov 2026)",
+  "claims": [
+    {
+      "id": "HW-097.a",
+      "kind": "app_notice",
+      "evidence_needed": false,
+      "claim": "A notice about how to use this part of the app. It makes no outside health claim.",
+      "pregnancy_stage": "Not applicable",
+      "country_applicability": "Not applicable",
+      "evidence_quality": {
+        "grade": null,
+        "note": "Not applicable: this text makes no outside health claim."
+      },
+      "sources": [
+        {
+          "source_id": "who-pa-2020",
+          "relation": "supports",
+          "locator": "not recorded",
+          "passage_summary": "Listed in the app as read on 10 Nov 2026. The guideline PDF was not re-opened, so the passage is not confirmed.",
+          "quote": null,
+          "passage_verified": false,
+          "verified_on": null,
+          "verified_by": null,
+          "note": null
+        }
+      ],
+      "conflicts": [],
+      "limitations": [],
+      "leads_not_verified": []
+    }
+  ],
+  "reviews": []
+}

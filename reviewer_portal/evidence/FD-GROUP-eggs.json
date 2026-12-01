@@ -1,0 +1,53 @@
+{
+  "id": "FD-GROUP-eggs",
+  "content_type": "food_list",
+  "where_in_app": "Food list: Eggs",
+  "app_text": "1 foods listed by name only (FD-077 to FD-077). The app gives no portions, nutrients or health claims.",
+  "route_to": [
+    "dietitian"
+  ],
+  "app_content_version": "git f26148a (12 Nov 2026)",
+  "entries": [
+    {
+      "id": "FD-077",
+      "text": "Egg, fully cooked"
+    }
+  ],
+  "claims": [
+    {
+      "id": "FD-GROUP-eggs.a",
+      "kind": "list_entry",
+      "evidence_needed": false,
+      "claim": "These foods are suitable to LIST as everyday foods for pregnant women in India (a list, not a recommendation).",
+      "pregnancy_stage": "Whole pregnancy",
+      "country_applicability": "India",
+      "evidence_quality": {
+        "grade": null,
+        "note": "Not applicable: this text makes no outside health claim."
+      },
+      "sources": [
+        {
+          "source_id": "mohfw-booklet-expecting-mothers",
+          "relation": "context",
+          "locator": "Pages 9 and 10, Diet during pregnancy",
+          "passage_summary": "Egg is named as a source of protein for non-vegetarians.",
+          "quote": null,
+          "passage_verified": true,
+          "verified_on": "2026-11-12",
+          "verified_by": "AI assistant (Claude), extraction only",
+          "note": null
+        }
+      ],
+      "conflicts": [],
+      "limitations": [
+        "The booklet names food groups, not each food. Each food on the list still needs the dietitian's yes or no.",
+        "Regional suitability, allergies and medical diets are not covered.",
+        "Food names and IFCT 2017 codes are references only; no NIN data is stored (permission not received)."
+      ],
+      "leads_not_verified": [
+        "ICMR-NIN Dietary Guidelines for Indians 2024, Guideline 2 (pregnancy): cite only; could not be opened."
+      ]
+    }
+  ],
+  "reviews": []
+}

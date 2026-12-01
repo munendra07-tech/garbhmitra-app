@@ -1,0 +1,42 @@
+{
+  "id": "HW-049",
+  "content_type": "health_wording",
+  "where_in_app": "Birth and emergency plan",
+  "app_text": "Write down your plan now, so you and your family know what to do when labour starts or if there is an emergency. You decide what to write. It is saved only on this phone.",
+  "route_to": [
+    "midwife",
+    "obstetrician"
+  ],
+  "app_content_version": "git f26148a (12 Nov 2026)",
+  "claims": [
+    {
+      "id": "HW-049.a",
+      "kind": "app_notice",
+      "evidence_needed": false,
+      "claim": "A notice about how to use this part of the app. It makes no outside health claim.",
+      "pregnancy_stage": "Not applicable",
+      "country_applicability": "Not applicable",
+      "evidence_quality": {
+        "grade": null,
+        "note": "Not applicable: this text makes no outside health claim."
+      },
+      "sources": [
+        {
+          "source_id": "mohfw-booklet-expecting-mothers",
+          "relation": "context",
+          "locator": "Page 13, Family support",
+          "passage_summary": "Advises arranging money and transport beforehand and avoiding delay when labour starts or a complication occurs.",
+          "quote": null,
+          "passage_verified": true,
+          "verified_on": "2026-11-12",
+          "verified_by": "AI assistant (Claude), extraction only",
+          "note": null
+        }
+      ],
+      "conflicts": [],
+      "limitations": [],
+      "leads_not_verified": []
+    }
+  ],
+  "reviews": []
+}

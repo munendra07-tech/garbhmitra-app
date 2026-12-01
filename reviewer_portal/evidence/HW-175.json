@@ -1,0 +1,49 @@
+{
+  "id": "HW-175",
+  "content_type": "health_wording",
+  "where_in_app": "My Anganwadi ration",
+  "app_text": "The page says pregnant and breastfeeding women enrolled at an Anganwadi centre get the meal. Ask your Anganwadi worker or ASHA how to enrol.",
+  "route_to": [
+    "public-health expert",
+    "dietitian"
+  ],
+  "app_content_version": "git f26148a (12 Nov 2026)",
+  "claims": [
+    {
+      "id": "HW-175.a",
+      "kind": "service_fact",
+      "evidence_needed": true,
+      "claim": "Implementation: Anganwadi workers and ASHAs identify and enrol pregnant and lactating women at the centre; all get MCP cards at Village Health and Nutrition Day.",
+      "pregnancy_stage": "Whole pregnancy and breastfeeding",
+      "country_applicability": "Telangana only; the page is undated.",
+      "evidence_quality": {
+        "grade": null,
+        "note": "Not applicable: this describes a government service, not a clinical recommendation."
+      },
+      "sources": [
+        {
+          "source_id": "ts-wdcw-arogya-lakshmi",
+          "relation": "supports",
+          "locator": "Food model table, menu and implementation paragraphs",
+          "passage_summary": "Implementation: Anganwadi workers and ASHAs identify and enrol pregnant and lactating women at the centre; all get MCP cards at Village Health and Nutrition Day.",
+          "quote": null,
+          "passage_verified": true,
+          "verified_on": "2026-11-13",
+          "verified_by": "AI assistant (Claude), extraction only",
+          "note": null
+        }
+      ],
+      "conflicts": [],
+      "limitations": [
+        "One official web page; it is the only source for this point.",
+        "The page has no date or G.O. number, so it is not known whether the food model is still current.",
+        "The page contradicts itself on milk (25 days with curd on 5 days, but '30 days' in the overview).",
+        "The page also names iron and folic acid tablets. That is a medicine, so the app does not repeat it."
+      ],
+      "leads_not_verified": [
+        "Current Telangana WDCW operational guidelines or G.O. for Arogya Lakshmi (2025-26): not found."
+      ]
+    }
+  ],
+  "reviews": []
+}

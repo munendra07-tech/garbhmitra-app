@@ -1,0 +1,30 @@
+{
+  "id": "HW-061",
+  "content_type": "health_wording",
+  "where_in_app": "Contraction timer",
+  "app_text": "This only records times, to show your doctor, nurse or ASHA worker. It does not tell you when to go to hospital: follow what they told you. If you are worried, do not wait: go to hospital or call {number}.",
+  "route_to": [
+    "midwife",
+    "obstetrician"
+  ],
+  "app_content_version": "git f26148a (12 Nov 2026)",
+  "claims": [
+    {
+      "id": "HW-061.a",
+      "kind": "app_notice",
+      "evidence_needed": false,
+      "claim": "A notice about what the app does or does not do, or an instruction to follow the woman's own doctor. It makes no outside health claim.",
+      "pregnancy_stage": "Not applicable",
+      "country_applicability": "Not applicable",
+      "evidence_quality": {
+        "grade": null,
+        "note": "Not applicable: this text makes no outside health claim."
+      },
+      "sources": [],
+      "conflicts": [],
+      "limitations": [],
+      "leads_not_verified": []
+    }
+  ],
+  "reviews": []
+}

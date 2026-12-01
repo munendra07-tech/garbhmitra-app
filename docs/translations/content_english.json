@@ -1,0 +1,938 @@
+[
+  {
+    "where": "Learn: topic title",
+    "english": "Antenatal check-ups"
+  },
+  {
+    "where": "Learn: Antenatal check-ups: heading",
+    "english": "When to start"
+  },
+  {
+    "where": "Learn: Antenatal check-ups: When to start",
+    "english": "Go for your first check-up as early as you can, ideally in the first 12 weeks of pregnancy."
+  },
+  {
+    "where": "Learn: Antenatal check-ups: When to start",
+    "english": "The World Health Organization advises at least 8 check-ups during pregnancy. Follow the plan your doctor or health worker gives you."
+  },
+  {
+    "where": "Learn: Antenatal check-ups: heading",
+    "english": "Free check-ups"
+  },
+  {
+    "where": "Learn: Antenatal check-ups: Free check-ups",
+    "english": "On the 9th of every month, designated government health centres give a free check-up to women in the 4th to 9th month of pregnancy. Ask your ASHA or health centre where to go."
+  },
+  {
+    "where": "Learn: Antenatal check-ups: heading",
+    "english": "At a check-up"
+  },
+  {
+    "where": "Learn: Antenatal check-ups: At a check-up",
+    "english": "Your blood pressure and weight are usually checked, and your blood and urine are tested."
+  },
+  {
+    "where": "Learn: Antenatal check-ups: At a check-up",
+    "english": "One ultrasound scan before 24 weeks is recommended."
+  },
+  {
+    "where": "Learn: Antenatal check-ups: At a check-up",
+    "english": "Take your Mother and Child Protection (MCP) card to every check-up, so your results are written down in one place."
+  },
+  {
+    "where": "Learn: Antenatal check-ups: heading",
+    "english": "Between check-ups"
+  },
+  {
+    "where": "Learn: Antenatal check-ups: Between check-ups",
+    "english": "If something worries you, do not wait for the next check-up. Get medical help early."
+  },
+  {
+    "where": "Learn: topic title",
+    "english": "Sleep and rest"
+  },
+  {
+    "where": "Learn: Sleep and rest: heading",
+    "english": "Sleeping position"
+  },
+  {
+    "where": "Learn: Sleep and rest: Sleeping position",
+    "english": "From 28 weeks of pregnancy, go to sleep on your side, not on your back."
+  },
+  {
+    "where": "Learn: Sleep and rest: Sleeping position",
+    "english": "Either side is fine. Indian heat-health advice suggests the left side."
+  },
+  {
+    "where": "Learn: Sleep and rest: Sleeping position",
+    "english": "Research has linked going to sleep on the back late in pregnancy with a higher chance of stillbirth. This may be because of the blood flow to the baby."
+  },
+  {
+    "where": "Learn: Sleep and rest: Sleeping position",
+    "english": "If you wake up on your back, do not worry. Just turn onto your side and go back to sleep."
+  },
+  {
+    "where": "Learn: Sleep and rest: heading",
+    "english": "Getting comfortable"
+  },
+  {
+    "where": "Learn: Sleep and rest: Getting comfortable",
+    "english": "A pillow under your bump and one between your knees can make lying on your side more comfortable."
+  },
+  {
+    "where": "Learn: Sleep and rest: heading",
+    "english": "Rest"
+  },
+  {
+    "where": "Learn: Sleep and rest: Rest",
+    "english": "Feeling tired is common, mostly in the first 12 weeks and late in pregnancy. Being tired will not harm you or your baby."
+  },
+  {
+    "where": "Learn: Sleep and rest: Rest",
+    "english": "Rest when you can. Sit with your feet up, and accept help from your family."
+  },
+  {
+    "where": "Learn: Sleep and rest: Rest",
+    "english": "In hot weather, rest more often and stay somewhere cool."
+  },
+  {
+    "where": "Learn: Sleep and rest: heading",
+    "english": "Sleeping better"
+  },
+  {
+    "where": "Learn: Sleep and rest: Sleeping better",
+    "english": "Have less tea, coffee and cola in the evening."
+  },
+  {
+    "where": "Learn: Sleep and rest: Sleeping better",
+    "english": "Try not to nap late in the afternoon or evening, so you feel sleepy at bedtime."
+  },
+  {
+    "where": "Learn: Sleep and rest: Sleeping better",
+    "english": "Relax before bed. Being active during the day can also help you sleep."
+  },
+  {
+    "where": "Learn: Sleep and rest: Sleeping better",
+    "english": "Strange dreams are common in pregnancy. Talking about them with someone you trust can help."
+  },
+  {
+    "where": "Learn: Sleep and rest: heading",
+    "english": "When to talk to someone"
+  },
+  {
+    "where": "Learn: Sleep and rest: When to talk to someone",
+    "english": "If poor sleep is troubling you, talk to your family, your doctor or your health worker."
+  },
+  {
+    "where": "Learn: Sleep and rest: When to talk to someone",
+    "english": "If you sleep badly and also feel hopeless, or have lost interest in things you used to enjoy, talk to your doctor. Help is available."
+  },
+  {
+    "where": "Learn: topic title",
+    "english": "Staying active"
+  },
+  {
+    "where": "Learn: Staying active: heading",
+    "english": "Your doctor's advice comes first"
+  },
+  {
+    "where": "Learn: Staying active: Your doctor's advice comes first",
+    "english": "If you have a health problem, or your doctor or health worker has told you to rest or limit activity, follow their advice. Ask them what is safe for you."
+  },
+  {
+    "where": "Learn: Staying active: Your doctor's advice comes first",
+    "english": "The points below are for women with a healthy pregnancy."
+  },
+  {
+    "where": "Learn: Staying active: heading",
+    "english": "Why stay active"
+  },
+  {
+    "where": "Learn: Staying active: Why stay active",
+    "english": "Being active is linked with better sleep, mood and fitness, and with a lower chance of diabetes and high blood pressure in pregnancy."
+  },
+  {
+    "where": "Learn: Staying active: Why stay active",
+    "english": "Studies have not found harm to mother or baby from moderate activity."
+  },
+  {
+    "where": "Learn: Staying active: heading",
+    "english": "How much"
+  },
+  {
+    "where": "Learn: Staying active: How much",
+    "english": "Aim for about 150 minutes of moderate activity each week, for example 30 minutes on 5 days. You can split it into shorter times across the day."
+  },
+  {
+    "where": "Learn: Staying active: How much",
+    "english": "Moderate means you breathe faster and feel warmer, but you can still talk."
+  },
+  {
+    "where": "Learn: Staying active: How much",
+    "english": "Twice a week, also do something that works your muscles, such as carrying shopping bags or yoga."
+  },
+  {
+    "where": "Learn: Staying active: How much",
+    "english": "If 150 minutes is too much, do what you can. Every minute counts."
+  },
+  {
+    "where": "Learn: Staying active: heading",
+    "english": "Getting started"
+  },
+  {
+    "where": "Learn: Staying active: Getting started",
+    "english": "If you were not active before, start slowly, for example 10 minutes a day, and build up bit by bit."
+  },
+  {
+    "where": "Learn: Staying active: Getting started",
+    "english": "If you were already active, you can usually carry on. Tell your doctor what you do."
+  },
+  {
+    "where": "Learn: Staying active: Getting started",
+    "english": "Do not start a new hard activity, such as running, while you are pregnant."
+  },
+  {
+    "where": "Learn: Staying active: heading",
+    "english": "Ideas that need no gym"
+  },
+  {
+    "where": "Learn: Staying active: Ideas that need no gym",
+    "english": "Walking: at home, at work or when you go out."
+  },
+  {
+    "where": "Learn: Staying active: Ideas that need no gym",
+    "english": "Dancing, cycling and swimming also count."
+  },
+  {
+    "where": "Learn: Staying active: Ideas that need no gym",
+    "english": "Yoga. If you join a class, tell the teacher you are pregnant."
+  },
+  {
+    "where": "Learn: Staying active: Ideas that need no gym",
+    "english": "Everyday tasks such as carrying shopping count too."
+  },
+  {
+    "where": "Learn: Staying active: heading",
+    "english": "Stay safe"
+  },
+  {
+    "where": "Learn: Staying active: Stay safe",
+    "english": "Avoid activities where you could fall or be hit on the tummy, such as contact sports."
+  },
+  {
+    "where": "Learn: Staying active: Stay safe",
+    "english": "Do not exercise on an empty stomach. It can make you feel faint."
+  },
+  {
+    "where": "Learn: Staying active: Stay safe",
+    "english": "Drink water, and wear light clothes so you do not get too hot."
+  },
+  {
+    "where": "Learn: Staying active: Stay safe",
+    "english": "Later in pregnancy, do not lie flat on your back for more than a few minutes while exercising. It can make you dizzy."
+  },
+  {
+    "where": "Learn: Staying active: Stay safe",
+    "english": "As your bump grows, gentler activity such as walking may feel better. Listen to your body."
+  },
+  {
+    "where": "Learn: Staying active: heading",
+    "english": "In hot weather"
+  },
+  {
+    "where": "Learn: Staying active: In hot weather",
+    "english": "Avoid the hottest part of the day. Stay in cool, shaded or airy places."
+  },
+  {
+    "where": "Learn: Staying active: In hot weather",
+    "english": "Cut down on hard work, rest more often and drink water often."
+  },
+  {
+    "where": "Learn: Staying active: heading",
+    "english": "When to stop"
+  },
+  {
+    "where": "Learn: Staying active: When to stop",
+    "english": "Stop if you feel unwell, too hot or uncomfortable."
+  },
+  {
+    "where": "Learn: Staying active: When to stop",
+    "english": "In hot weather, get medical help quickly if you feel dizzy, have a headache, or feel the baby moving less than usual."
+  },
+  {
+    "where": "Learn: Staying active: When to stop",
+    "english": "In an emergency, call 112."
+  },
+  {
+    "where": "Learn: topic title",
+    "english": "Pregnancy and work"
+  },
+  {
+    "where": "Learn: Pregnancy and work",
+    "english": "These are practical tips only. Rules on leave and benefits depend on where you work, so ask your employer or a trusted adviser."
+  },
+  {
+    "where": "Learn: Pregnancy and work: heading",
+    "english": "During the working day"
+  },
+  {
+    "where": "Learn: Pregnancy and work: During the working day",
+    "english": "Take short breaks to rest. Sit with your feet up when you can."
+  },
+  {
+    "where": "Learn: Pregnancy and work: During the working day",
+    "english": "Keep water with you and drink often, especially when it is hot."
+  },
+  {
+    "where": "Learn: Pregnancy and work: During the working day",
+    "english": "Accept help from family and others with work at home."
+  },
+  {
+    "where": "Learn: Pregnancy and work: heading",
+    "english": "Hard or outdoor work"
+  },
+  {
+    "where": "Learn: Pregnancy and work: Hard or outdoor work",
+    "english": "If your work is hard or in the heat, cut down on heavy work and rest more often."
+  },
+  {
+    "where": "Learn: Pregnancy and work: Hard or outdoor work",
+    "english": "If you can, avoid working in the hottest part of the day, and stay in shade or airy places."
+  },
+  {
+    "where": "Learn: Pregnancy and work: heading",
+    "english": "Check-ups"
+  },
+  {
+    "where": "Learn: Pregnancy and work: Check-ups",
+    "english": "Plan time for your check-ups. Free check-ups are held at designated government health centres on the 9th of every month."
+  },
+  {
+    "where": "Learn: Pregnancy and work: When to stop",
+    "english": "Stop and rest if you feel unwell, too hot or uncomfortable."
+  },
+  {
+    "where": "Learn: topic title",
+    "english": "Questions to ask your doctor"
+  },
+  {
+    "where": "Learn: Questions to ask your doctor",
+    "english": "Demo text only. Doctor-reviewed information on this topic will appear here."
+  },
+  {
+    "where": "Food name (grains)",
+    "english": "Rice"
+  },
+  {
+    "where": "Food name (grains)",
+    "english": "Wheat roti (chapati)"
+  },
+  {
+    "where": "Food name (grains)",
+    "english": "Ragi (finger millet)"
+  },
+  {
+    "where": "Food name (grains)",
+    "english": "Jowar (sorghum)"
+  },
+  {
+    "where": "Food name (grains)",
+    "english": "Bajra (pearl millet)"
+  },
+  {
+    "where": "Food name (grains)",
+    "english": "Maize (makka)"
+  },
+  {
+    "where": "Food name (grains)",
+    "english": "Rice flakes (poha)"
+  },
+  {
+    "where": "Food name (grains)",
+    "english": "Brown rice"
+  },
+  {
+    "where": "Food name (grains)",
+    "english": "Semolina (rava, sooji)"
+  },
+  {
+    "where": "Food name (grains)",
+    "english": "Barley (jau)"
+  },
+  {
+    "where": "Food name (grains)",
+    "english": "Little millet (samai, kutki)"
+  },
+  {
+    "where": "Food name (grains)",
+    "english": "Kodo millet (varagu)"
+  },
+  {
+    "where": "Food name (pulses)",
+    "english": "Toor dal"
+  },
+  {
+    "where": "Food name (pulses)",
+    "english": "Moong dal"
+  },
+  {
+    "where": "Food name (pulses)",
+    "english": "Chana (chickpeas)"
+  },
+  {
+    "where": "Food name (pulses)",
+    "english": "Rajma (kidney beans)"
+  },
+  {
+    "where": "Food name (pulses)",
+    "english": "Masoor dal"
+  },
+  {
+    "where": "Food name (pulses)",
+    "english": "Urad dal"
+  },
+  {
+    "where": "Food name (pulses)",
+    "english": "Chana dal"
+  },
+  {
+    "where": "Food name (pulses)",
+    "english": "Whole moong"
+  },
+  {
+    "where": "Food name (pulses)",
+    "english": "Lobia (cowpea)"
+  },
+  {
+    "where": "Food name (pulses)",
+    "english": "Horse gram (kulthi)"
+  },
+  {
+    "where": "Food name (pulses)",
+    "english": "Dried peas (matar)"
+  },
+  {
+    "where": "Food name (pulses)",
+    "english": "Soybean"
+  },
+  {
+    "where": "Food name (pulses)",
+    "english": "Moth bean (matki)"
+  },
+  {
+    "where": "Food name (greens)",
+    "english": "Palak (spinach)"
+  },
+  {
+    "where": "Food name (greens)",
+    "english": "Methi (fenugreek leaves)"
+  },
+  {
+    "where": "Food name (greens)",
+    "english": "Drumstick leaves (moringa)"
+  },
+  {
+    "where": "Food name (greens)",
+    "english": "Amaranth leaves (chaulai)"
+  },
+  {
+    "where": "Food name (greens)",
+    "english": "Mustard leaves (sarson)"
+  },
+  {
+    "where": "Food name (greens)",
+    "english": "Bathua leaves"
+  },
+  {
+    "where": "Food name (greens)",
+    "english": "Colocasia leaves (arbi patta)"
+  },
+  {
+    "where": "Food name (greens)",
+    "english": "Radish leaves"
+  },
+  {
+    "where": "Food name (greens)",
+    "english": "Gongura (gogu) leaves"
+  },
+  {
+    "where": "Food name (greens)",
+    "english": "Cabbage"
+  },
+  {
+    "where": "Food name (vegetables)",
+    "english": "Carrot"
+  },
+  {
+    "where": "Food name (vegetables)",
+    "english": "Pumpkin"
+  },
+  {
+    "where": "Food name (vegetables)",
+    "english": "Bottle gourd (lauki)"
+  },
+  {
+    "where": "Food name (vegetables)",
+    "english": "Brinjal (baingan)"
+  },
+  {
+    "where": "Food name (vegetables)",
+    "english": "Ladies finger (bhindi)"
+  },
+  {
+    "where": "Food name (vegetables)",
+    "english": "Tomato"
+  },
+  {
+    "where": "Food name (vegetables)",
+    "english": "Cauliflower"
+  },
+  {
+    "where": "Food name (vegetables)",
+    "english": "French beans"
+  },
+  {
+    "where": "Food name (vegetables)",
+    "english": "Cluster beans (gawar)"
+  },
+  {
+    "where": "Food name (vegetables)",
+    "english": "Drumstick (moringa pods)"
+  },
+  {
+    "where": "Food name (vegetables)",
+    "english": "Ridge gourd (turai)"
+  },
+  {
+    "where": "Food name (vegetables)",
+    "english": "Bitter gourd (karela)"
+  },
+  {
+    "where": "Food name (vegetables)",
+    "english": "Ash gourd"
+  },
+  {
+    "where": "Food name (vegetables)",
+    "english": "Green peas"
+  },
+  {
+    "where": "Food name (vegetables)",
+    "english": "Raw banana (plantain)"
+  },
+  {
+    "where": "Food name (vegetables)",
+    "english": "Ivy gourd (tindora, kovai)"
+  },
+  {
+    "where": "Food name (vegetables)",
+    "english": "Beetroot"
+  },
+  {
+    "where": "Food name (vegetables)",
+    "english": "Potato"
+  },
+  {
+    "where": "Food name (vegetables)",
+    "english": "Sweet potato (shakarkandi)"
+  },
+  {
+    "where": "Food name (vegetables)",
+    "english": "Elephant yam (suran)"
+  },
+  {
+    "where": "Food name (fruits)",
+    "english": "Banana"
+  },
+  {
+    "where": "Food name (fruits)",
+    "english": "Guava"
+  },
+  {
+    "where": "Food name (fruits)",
+    "english": "Orange"
+  },
+  {
+    "where": "Food name (fruits)",
+    "english": "Apple"
+  },
+  {
+    "where": "Food name (fruits)",
+    "english": "Mango (ripe)"
+  },
+  {
+    "where": "Food name (fruits)",
+    "english": "Amla (Indian gooseberry)"
+  },
+  {
+    "where": "Food name (fruits)",
+    "english": "Pomegranate"
+  },
+  {
+    "where": "Food name (fruits)",
+    "english": "Sapota (chikoo)"
+  },
+  {
+    "where": "Food name (fruits)",
+    "english": "Sweet lime (mosambi)"
+  },
+  {
+    "where": "Food name (fruits)",
+    "english": "Watermelon"
+  },
+  {
+    "where": "Food name (fruits)",
+    "english": "Jackfruit (ripe)"
+  },
+  {
+    "where": "Food name (fruits)",
+    "english": "Dates (khajur)"
+  },
+  {
+    "where": "Food name (fruits)",
+    "english": "Muskmelon"
+  },
+  {
+    "where": "Food name (nutsSeeds)",
+    "english": "Groundnut (peanut)"
+  },
+  {
+    "where": "Food name (nutsSeeds)",
+    "english": "Sesame seeds (til)"
+  },
+  {
+    "where": "Food name (nutsSeeds)",
+    "english": "Coconut (fresh)"
+  },
+  {
+    "where": "Food name (nutsSeeds)",
+    "english": "Flaxseed (alsi)"
+  },
+  {
+    "where": "Food name (nutsSeeds)",
+    "english": "Almond"
+  },
+  {
+    "where": "Food name (dairy)",
+    "english": "Curd (dahi)"
+  },
+  {
+    "where": "Food name (dairy)",
+    "english": "Boiled milk"
+  },
+  {
+    "where": "Food name (dairy)",
+    "english": "Paneer"
+  },
+  {
+    "where": "Food name (eggs)",
+    "english": "Egg, fully cooked"
+  },
+  {
+    "where": "Food name (chicken)",
+    "english": "Chicken"
+  },
+  {
+    "where": "Food name (chicken)",
+    "english": "Country chicken (desi murgi)"
+  },
+  {
+    "where": "Food name (fish)",
+    "english": "Rohu"
+  },
+  {
+    "where": "Food name (fish)",
+    "english": "Catla"
+  },
+  {
+    "where": "Food name (fish)",
+    "english": "Hilsa (ilish)"
+  },
+  {
+    "where": "Food name (fish)",
+    "english": "Indian mackerel (bangda, ayala)"
+  },
+  {
+    "where": "Food name (fish)",
+    "english": "Sardine (mathi, tarli)"
+  },
+  {
+    "where": "Food name (fish)",
+    "english": "Pomfret"
+  },
+  {
+    "where": "Food name (fish)",
+    "english": "Mullet"
+  },
+  {
+    "where": "Food name (fish)",
+    "english": "Tilapia"
+  },
+  {
+    "where": "Food name (fish)",
+    "english": "Bombay duck (bombil)"
+  },
+  {
+    "where": "Food name (fish)",
+    "english": "Pearl spot (karimeen)"
+  },
+  {
+    "where": "Food name (fish)",
+    "english": "Anchovy (natholi)"
+  },
+  {
+    "where": "Food name (fish)",
+    "english": "Prawns"
+  },
+  {
+    "where": "Food name (fish)",
+    "english": "Crab"
+  },
+  {
+    "where": "Food name (meat)",
+    "english": "Goat meat (mutton)"
+  },
+  {
+    "where": "Food name (meat)",
+    "english": "Sheep meat"
+  },
+  {
+    "where": "Food safety note (dairy)",
+    "english": "UK public-health advice is to avoid unpasteurised (raw) milk and foods made from it, and lists paneer made from pasteurised milk as safe. Boiling milk at home is common in India; a dietitian is to confirm this wording."
+  },
+  {
+    "where": "Food safety note (eggs)",
+    "english": "Eat eggs well cooked, with the white and yolk set. UK advice is to avoid raw or runny eggs unless they carry a UK safety mark, which eggs sold in India do not."
+  },
+  {
+    "where": "Food safety note (chicken)",
+    "english": "Cook chicken until it is steaming hot all the way through, with no pink meat or blood."
+  },
+  {
+    "where": "Food safety note (meat)",
+    "english": "Cook meat until no pink or blood remains. Liver is not listed: UK public-health advice is to avoid liver and liver products in pregnancy because they are very high in vitamin A."
+  },
+  {
+    "where": "Food safety note (fish)",
+    "english": "Cook fish and prawns fully; avoid raw shellfish. Shark, swordfish, marlin and king mackerel are not listed because they are high in mercury (US FDA). UK advice is no more than 2 portions of oily fish, such as mackerel or sardines, a week in pregnancy."
+  },
+  {
+    "where": "Meal idea",
+    "english": "Dal-chawal"
+  },
+  {
+    "where": "Meal idea",
+    "english": "Moong dal khichdi"
+  },
+  {
+    "where": "Meal idea",
+    "english": "Rajma-chawal"
+  },
+  {
+    "where": "Meal idea",
+    "english": "Curd rice"
+  },
+  {
+    "where": "Meal idea",
+    "english": "Palak sabzi with roti"
+  },
+  {
+    "where": "Meal idea",
+    "english": "Chana curry with roti"
+  },
+  {
+    "where": "Meal idea",
+    "english": "Pumpkin sabzi with roti"
+  },
+  {
+    "where": "Meal idea",
+    "english": "Lauki dal with rice"
+  },
+  {
+    "where": "Meal idea",
+    "english": "Moong dal with carrot"
+  },
+  {
+    "where": "Meal idea",
+    "english": "Ragi roti with dal"
+  },
+  {
+    "where": "Meal idea",
+    "english": "Jowar bhakri with methi sabzi"
+  },
+  {
+    "where": "Meal idea",
+    "english": "Bajra roti with curd"
+  },
+  {
+    "where": "Meal idea",
+    "english": "Banana with curd"
+  },
+  {
+    "where": "Meal idea",
+    "english": "Egg curry with rice"
+  },
+  {
+    "where": "Meal idea",
+    "english": "Egg bhurji with roti"
+  },
+  {
+    "where": "Meal idea",
+    "english": "Masoor dal with rice"
+  },
+  {
+    "where": "Meal idea",
+    "english": "Drumstick sambar with rice"
+  },
+  {
+    "where": "Meal idea",
+    "english": "Poha with peas"
+  },
+  {
+    "where": "Meal idea",
+    "english": "Vegetable upma"
+  },
+  {
+    "where": "Meal idea",
+    "english": "Sarson ka saag with makki roti"
+  },
+  {
+    "where": "Meal idea",
+    "english": "Aloo-matar with roti"
+  },
+  {
+    "where": "Meal idea",
+    "english": "Bhindi sabzi with roti"
+  },
+  {
+    "where": "Meal idea",
+    "english": "Baingan sabzi with jowar bhakri"
+  },
+  {
+    "where": "Meal idea",
+    "english": "Horse gram (kulthi) dal with rice"
+  },
+  {
+    "where": "Meal idea",
+    "english": "Lobia curry with rice"
+  },
+  {
+    "where": "Meal idea",
+    "english": "Palak paneer with roti"
+  },
+  {
+    "where": "Meal idea",
+    "english": "Ragi porridge with milk"
+  },
+  {
+    "where": "Meal idea",
+    "english": "Chicken curry with rice"
+  },
+  {
+    "where": "Meal idea",
+    "english": "Chicken curry with roti"
+  },
+  {
+    "where": "Meal idea",
+    "english": "Rohu fish curry with rice"
+  },
+  {
+    "where": "Meal idea",
+    "english": "Sardine (mathi) curry with rice"
+  },
+  {
+    "where": "Meal idea",
+    "english": "Bangda fish curry with rice"
+  },
+  {
+    "where": "Meal idea",
+    "english": "Prawn curry with rice"
+  },
+  {
+    "where": "Meal idea",
+    "english": "Mutton curry with roti"
+  },
+  {
+    "where": "Meal idea",
+    "english": "Egg curry with palak and rice"
+  },
+  {
+    "where": "Pregnancy timeline: week title",
+    "english": "Week 8"
+  },
+  {
+    "where": "Pregnancy timeline: week text",
+    "english": "Demo text only. Doctor-reviewed information for this week will appear here."
+  },
+  {
+    "where": "Pregnancy timeline: week title",
+    "english": "Week 20"
+  },
+  {
+    "where": "Pregnancy timeline: week title",
+    "english": "Week 32"
+  },
+  {
+    "where": "Warning signs: emergency message",
+    "english": "If you feel very unwell, or you are worried about yourself or your baby, do not wait. Go to the nearest hospital or call emergency services now."
+  },
+  {
+    "where": "Warning signs: list not added yet",
+    "english": "The list of warning signs has not been added to this app yet. Please ask your doctor or health worker which signs you should watch for in your pregnancy."
+  },
+  {
+    "where": "Hospital bag item (mother)",
+    "english": "Mother and Child Protection (MCP) card, and any reports or papers from your check-ups"
+  },
+  {
+    "where": "Hospital bag item (mother)",
+    "english": "An identity card, and any scheme or insurance card you have"
+  },
+  {
+    "where": "Hospital bag item (mother)",
+    "english": "Medicines your doctor gave you, in their packets, with the prescription"
+  },
+  {
+    "where": "Hospital bag item (mother)",
+    "english": "Some money for travel and food"
+  },
+  {
+    "where": "Hospital bag item (mother)",
+    "english": "Mobile phone and charger"
+  },
+  {
+    "where": "Hospital bag item (mother)",
+    "english": "Important phone numbers written on paper"
+  },
+  {
+    "where": "Hospital bag item (mother)",
+    "english": "Loose, comfortable clothes that open at the front"
+  },
+  {
+    "where": "Hospital bag item (mother)",
+    "english": "Sanitary pads"
+  },
+  {
+    "where": "Hospital bag item (mother)",
+    "english": "Soap, towel, toothbrush, comb and slippers"
+  },
+  {
+    "where": "Hospital bag item (mother)",
+    "english": "A water bottle"
+  },
+  {
+    "where": "Hospital bag item (baby)",
+    "english": "Soft, clean cotton clothes for the baby"
+  },
+  {
+    "where": "Hospital bag item (baby)",
+    "english": "Soft clean cloths or a blanket to wrap the baby"
+  },
+  {
+    "where": "Hospital bag item (baby)",
+    "english": "A cap and socks for the baby"
+  },
+  {
+    "where": "Hospital bag item (baby)",
+    "english": "Clean cloth nappies or diapers"
+  }
+]

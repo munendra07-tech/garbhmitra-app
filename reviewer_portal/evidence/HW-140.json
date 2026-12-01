@@ -1,0 +1,88 @@
+{
+  "id": "HW-140",
+  "content_type": "food_safety_note",
+  "where_in_app": "Food safety note (dairy)",
+  "app_text": "UK public-health advice is to avoid unpasteurised (raw) milk and foods made from it, and lists paneer made from pasteurised milk as safe. Boiling milk at home is common in India; a dietitian is to confirm this wording.",
+  "route_to": [
+    "dietitian",
+    "obstetrician"
+  ],
+  "claims": [
+    {
+      "id": "HW-140.a",
+      "claim": "Avoid unpasteurised (raw) milk and foods made from it in pregnancy.",
+      "pregnancy_stage": "Whole pregnancy",
+      "country_applicability": "UK and US advice verified. No Indian official pregnancy-specific advice was found.",
+      "evidence_quality": {
+        "grade": null,
+        "note": "Not assessed. No grade is recorded unless the source states one or a qualified reviewer assigns it."
+      },
+      "sources": [
+        {
+          "source_id": "mohfw-booklet-expecting-mothers",
+          "relation": "context",
+          "locator": "Page 9, Diet during pregnancy",
+          "passage_summary": "Recommends milk and dairy foods such as curd, buttermilk and paneer. Nothing is said about raw, boiled or pasteurised milk.",
+          "quote": null,
+          "passage_verified": true,
+          "verified_on": "2026-11-12",
+          "verified_by": "AI assistant (Claude), extraction only",
+          "note": null
+        },
+        {
+          "source_id": "nhs-foods-to-avoid",
+          "relation": "supports",
+          "locator": "Dairy section",
+          "passage_summary": "Unpasteurised milk and dairy foods are listed as foods to avoid because of listeria; paneer is listed among pasteurised cheeses that are fine to eat.",
+          "quote": null,
+          "passage_verified": true,
+          "verified_on": "2026-11-12",
+          "verified_by": "AI assistant (Claude), extraction only",
+          "note": null
+        },
+        {
+          "source_id": "fda-raw-milk",
+          "relation": "supports",
+          "locator": "Section on pregnant women",
+          "passage_summary": "Raw milk and foods made from it can carry listeria, which can cause miscarriage or serious illness of the newborn, even if the mother does not feel ill.",
+          "quote": null,
+          "passage_verified": true,
+          "verified_on": "2026-11-12",
+          "verified_by": "AI assistant (Claude), extraction only",
+          "note": null
+        }
+      ],
+      "conflicts": [],
+      "limitations": [
+        "Neither source is Indian. In India much milk is bought loose and boiled at home, which these pages do not discuss."
+      ],
+      "leads_not_verified": [],
+      "kind": "clinical_claim",
+      "evidence_needed": true
+    },
+    {
+      "id": "HW-140.b",
+      "claim": "Whether milk boiled at home is acceptable in pregnancy (the Indian practice).",
+      "pregnancy_stage": "Whole pregnancy",
+      "country_applicability": "India.",
+      "evidence_quality": {
+        "grade": null,
+        "note": "Not assessed. No grade is recorded unless the source states one or a qualified reviewer assigns it."
+      },
+      "sources": [],
+      "conflicts": [],
+      "limitations": [
+        "No official source that answers this for pregnancy was found today. The FDA page does not mention boiling. FSSAI's home food-safety booklet (seen in a search summary) gives general cooking advice only.",
+        "The app does not make a claim here; it tells the reader a dietitian is to confirm. That sentence should not reach users as written."
+      ],
+      "leads_not_verified": [
+        "FSSAI 'Food Safety at Home' booklet and FSSAI milk standards: seen in a search summary only.",
+        "Irish food-safety agencies' advice on boiling raw milk: seen in a search summary only."
+      ],
+      "kind": "clinical_claim",
+      "evidence_needed": true
+    }
+  ],
+  "app_content_version": "git f26148a (12 Nov 2026)",
+  "reviews": []
+}

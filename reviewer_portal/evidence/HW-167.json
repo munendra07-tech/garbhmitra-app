@@ -1,0 +1,49 @@
+{
+  "id": "HW-167",
+  "content_type": "health_wording",
+  "where_in_app": "My Anganwadi ration",
+  "app_text": "The page says the ration is handed out twice a month, preferably on the first and third Friday, and that supplementary nutrition is given on about 25 days a month.",
+  "route_to": [
+    "public-health expert",
+    "dietitian"
+  ],
+  "app_content_version": "git f26148a (12 Nov 2026)",
+  "claims": [
+    {
+      "id": "HW-167.a",
+      "kind": "service_fact",
+      "evidence_needed": true,
+      "claim": "Services: THR distributed twice a month, preferably on the 1st and 3rd Friday; supplementary nutrition for a minimum of 300 days a year, on average 25 days a month.",
+      "pregnancy_stage": "Whole pregnancy and breastfeeding (6 months)",
+      "country_applicability": "Andhra Pradesh only; the page is undated.",
+      "evidence_quality": {
+        "grade": null,
+        "note": "Not applicable: this describes a government service, not a clinical recommendation."
+      },
+      "sources": [
+        {
+          "source_id": "ap-wdcw-saksham-page",
+          "relation": "supports",
+          "locator": "Services and Components tables",
+          "passage_summary": "Services: THR distributed twice a month, preferably on the 1st and 3rd Friday; supplementary nutrition for a minimum of 300 days a year, on average 25 days a month.",
+          "quote": null,
+          "passage_verified": true,
+          "verified_on": "2026-11-14",
+          "verified_by": "AI assistant (Claude), extraction only",
+          "note": null
+        }
+      ],
+      "conflicts": [],
+      "limitations": [
+        "One official web page; it is the only source for this point.",
+        "The page has no date or G.O. number, so it is not known when the quantities were set.",
+        "It conflicts with the 2019 order (a hot meal at the centre) that the app also shows folded away; which applies in a given area was NOT confirmed.",
+        "Milk is shown in the state-budget columns; whether it is included in every kit was not checked."
+      ],
+      "leads_not_verified": [
+        "The AP G.O. behind the current monthly ration: not found."
+      ]
+    }
+  ],
+  "reviews": []
+}

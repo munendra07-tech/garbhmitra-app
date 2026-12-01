@@ -1,0 +1,11 @@
+# Screen text lives in lib/l10n/app_<language>.arb.
+# English (app_en.arb) is the master list. To add a language, copy it to
+# for example app_hi.arb and translate. Medical wording must be reviewed by
+# a qualified person before release; do not rely on machine translation.
+arb-dir: lib/l10n
+template-arb-file: app_en.arb
+output-localization-file: app_localizations.dart
+output-class: AppLocalizations
+nullable-getter: false
+# Lines still in English for each language are listed here after a build.
+untranslated-messages-file: build/untranslated_messages.json

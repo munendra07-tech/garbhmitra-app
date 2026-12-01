@@ -1,0 +1,49 @@
+{
+  "id": "HW-162",
+  "content_type": "health_wording",
+  "where_in_app": "My Anganwadi ration",
+  "app_text": "Andhra Pradesh Women Development and Child Welfare Department, Saksham Anganwadi and Poshan 2.0 page, read on 14 Nov 2026. The page is not dated. It lists the monthly take-home ration for pregnant women and breastfeeding mothers.",
+  "route_to": [
+    "public-health expert",
+    "dietitian"
+  ],
+  "app_content_version": "git f26148a (12 Nov 2026)",
+  "claims": [
+    {
+      "id": "HW-162.a",
+      "kind": "service_fact",
+      "evidence_needed": true,
+      "claim": "The AP WDCW Saksham Anganwadi and Poshan 2.0 page lists a monthly take-home ration (THR) for pregnant women and lactating mothers.",
+      "pregnancy_stage": "Whole pregnancy and breastfeeding (6 months)",
+      "country_applicability": "Andhra Pradesh only; the page is undated.",
+      "evidence_quality": {
+        "grade": null,
+        "note": "Not applicable: this describes a government service, not a clinical recommendation."
+      },
+      "sources": [
+        {
+          "source_id": "ap-wdcw-saksham-page",
+          "relation": "supports",
+          "locator": "Services and Components tables",
+          "passage_summary": "The AP WDCW Saksham Anganwadi and Poshan 2.0 page lists a monthly take-home ration (THR) for pregnant women and lactating mothers.",
+          "quote": null,
+          "passage_verified": true,
+          "verified_on": "2026-11-14",
+          "verified_by": "AI assistant (Claude), extraction only",
+          "note": null
+        }
+      ],
+      "conflicts": [],
+      "limitations": [
+        "One official web page; it is the only source for this point.",
+        "The page has no date or G.O. number, so it is not known when the quantities were set.",
+        "It conflicts with the 2019 order (a hot meal at the centre) that the app also shows folded away; which applies in a given area was NOT confirmed.",
+        "Milk is shown in the state-budget columns; whether it is included in every kit was not checked."
+      ],
+      "leads_not_verified": [
+        "The AP G.O. behind the current monthly ration: not found."
+      ]
+    }
+  ],
+  "reviews": []
+}

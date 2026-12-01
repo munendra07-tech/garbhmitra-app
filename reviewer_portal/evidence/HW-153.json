@@ -1,0 +1,50 @@
+{
+  "id": "HW-153",
+  "content_type": "health_wording",
+  "where_in_app": "My Anganwadi ration",
+  "app_text": "1 egg every day for 25 days",
+  "route_to": [
+    "public-health expert",
+    "dietitian"
+  ],
+  "app_content_version": "git f26148a (12 Nov 2026)",
+  "claims": [
+    {
+      "id": "HW-153.a",
+      "kind": "service_fact",
+      "evidence_needed": true,
+      "claim": "Annexure II, pregnant women and lactating mothers: 1 egg daily for 25 days.",
+      "pregnancy_stage": "Whole pregnancy and breastfeeding",
+      "country_applicability": "Andhra Pradesh only, and only the 77 mandals listed in the order, as of 2019.",
+      "evidence_quality": {
+        "grade": null,
+        "note": "Not applicable: this describes a government service, not a clinical recommendation."
+      },
+      "sources": [
+        {
+          "source_id": "ap-go-ms-16-2019",
+          "relation": "supports",
+          "locator": "Annexure II, item 3 (pregnant women, lactating mothers)",
+          "passage_summary": "Annexure II, pregnant women and lactating mothers: 1 egg daily for 25 days.",
+          "quote": null,
+          "passage_verified": true,
+          "verified_on": "2026-11-13",
+          "verified_by": "AI assistant (Claude), extraction only",
+          "note": null
+        }
+      ],
+      "conflicts": [],
+      "limitations": [
+        "One state government order from 2019; it is the only source for this point.",
+        "The order covers 77 listed scheduled and tribal mandals. Whether it still applies, was extended to other areas, or was changed after 2019 was NOT confirmed (later news reports describe a different or wider scheme).",
+        "District names in the order are the pre-2022 names.",
+        "The copy read was hosted on vikaspedia.in, not on an Andhra Pradesh government site. The reviewer or the department should confirm the current food model."
+      ],
+      "leads_not_verified": [
+        "Current Andhra Pradesh WD&CW food model for pregnant and lactating women (2025-26): not found.",
+        "Saksham Anganwadi and Poshan 2.0 national guidelines (Take Home Ration norms): listed, not read."
+      ]
+    }
+  ],
+  "reviews": []
+}

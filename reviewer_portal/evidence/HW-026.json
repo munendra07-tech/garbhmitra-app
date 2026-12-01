@@ -1,0 +1,30 @@
+{
+  "id": "HW-026",
+  "content_type": "health_wording",
+  "where_in_app": "Medication list and medicine reminders",
+  "app_text": "Reminders only repeat the times you choose, and they say nothing about doses. They can be delayed or missed, for example by your phone's battery settings. Do not rely on them alone.",
+  "route_to": [
+    "clinical pharmacist",
+    "obstetrician"
+  ],
+  "app_content_version": "git f26148a (12 Nov 2026)",
+  "claims": [
+    {
+      "id": "HW-026.a",
+      "kind": "app_notice",
+      "evidence_needed": false,
+      "claim": "A notice about what the app does or does not do, or an instruction to follow the woman's own doctor. It makes no outside health claim.",
+      "pregnancy_stage": "Not applicable",
+      "country_applicability": "Not applicable",
+      "evidence_quality": {
+        "grade": null,
+        "note": "Not applicable: this text makes no outside health claim."
+      },
+      "sources": [],
+      "conflicts": [],
+      "limitations": [],
+      "leads_not_verified": []
+    }
+  ],
+  "reviews": []
+}

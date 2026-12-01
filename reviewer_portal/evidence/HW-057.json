@@ -1,0 +1,29 @@
+{
+  "id": "HW-057",
+  "content_type": "health_wording",
+  "where_in_app": "My readings",
+  "app_text": "Lower number (diastolic)",
+  "route_to": [
+    "obstetrician"
+  ],
+  "app_content_version": "git f26148a (12 Nov 2026)",
+  "claims": [
+    {
+      "id": "HW-057.a",
+      "kind": "label",
+      "evidence_needed": false,
+      "claim": "A heading or field label. It makes no health claim.",
+      "pregnancy_stage": "Not applicable",
+      "country_applicability": "Not applicable",
+      "evidence_quality": {
+        "grade": null,
+        "note": "Not applicable: this text makes no outside health claim."
+      },
+      "sources": [],
+      "conflicts": [],
+      "limitations": [],
+      "leads_not_verified": []
+    }
+  ],
+  "reviews": []
+}

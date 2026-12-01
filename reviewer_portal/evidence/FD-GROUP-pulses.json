@@ -1,0 +1,101 @@
+{
+  "id": "FD-GROUP-pulses",
+  "content_type": "food_list",
+  "where_in_app": "Food list: Pulses and dals",
+  "app_text": "13 foods listed by name only (FD-013 to FD-025). The app gives no portions, nutrients or health claims.",
+  "route_to": [
+    "dietitian"
+  ],
+  "app_content_version": "git f26148a (12 Nov 2026)",
+  "entries": [
+    {
+      "id": "FD-013",
+      "text": "Toor dal"
+    },
+    {
+      "id": "FD-014",
+      "text": "Moong dal"
+    },
+    {
+      "id": "FD-015",
+      "text": "Chana (chickpeas)"
+    },
+    {
+      "id": "FD-016",
+      "text": "Rajma (kidney beans)"
+    },
+    {
+      "id": "FD-017",
+      "text": "Masoor dal"
+    },
+    {
+      "id": "FD-018",
+      "text": "Urad dal"
+    },
+    {
+      "id": "FD-019",
+      "text": "Chana dal"
+    },
+    {
+      "id": "FD-020",
+      "text": "Whole moong"
+    },
+    {
+      "id": "FD-021",
+      "text": "Lobia (cowpea)"
+    },
+    {
+      "id": "FD-022",
+      "text": "Horse gram (kulthi)"
+    },
+    {
+      "id": "FD-023",
+      "text": "Dried peas (matar)"
+    },
+    {
+      "id": "FD-024",
+      "text": "Soybean"
+    },
+    {
+      "id": "FD-025",
+      "text": "Moth bean (matki)"
+    }
+  ],
+  "claims": [
+    {
+      "id": "FD-GROUP-pulses.a",
+      "kind": "list_entry",
+      "evidence_needed": false,
+      "claim": "These foods are suitable to LIST as everyday foods for pregnant women in India (a list, not a recommendation).",
+      "pregnancy_stage": "Whole pregnancy",
+      "country_applicability": "India",
+      "evidence_quality": {
+        "grade": null,
+        "note": "Not applicable: this text makes no outside health claim."
+      },
+      "sources": [
+        {
+          "source_id": "mohfw-booklet-expecting-mothers",
+          "relation": "context",
+          "locator": "Pages 9 and 10, Diet during pregnancy",
+          "passage_summary": "Pulses (dal) are named as a source of protein.",
+          "quote": null,
+          "passage_verified": true,
+          "verified_on": "2026-11-12",
+          "verified_by": "AI assistant (Claude), extraction only",
+          "note": null
+        }
+      ],
+      "conflicts": [],
+      "limitations": [
+        "The booklet names food groups, not each food. Each food on the list still needs the dietitian's yes or no.",
+        "Regional suitability, allergies and medical diets are not covered.",
+        "Food names and IFCT 2017 codes are references only; no NIN data is stored (permission not received)."
+      ],
+      "leads_not_verified": [
+        "ICMR-NIN Dietary Guidelines for Indians 2024, Guideline 2 (pregnancy): cite only; could not be opened."
+      ]
+    }
+  ],
+  "reviews": []
+}

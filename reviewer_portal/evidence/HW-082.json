@@ -1,0 +1,44 @@
+{
+  "id": "HW-082",
+  "content_type": "health_wording",
+  "where_in_app": "Learn: Sleep and rest: Getting comfortable",
+  "app_text": "A pillow under your bump and one between your knees can make lying on your side more comfortable.",
+  "route_to": [
+    "obstetrician",
+    "midwife"
+  ],
+  "app_content_version": "git f26148a (12 Nov 2026)",
+  "claims": [
+    {
+      "id": "HW-082.a",
+      "kind": "clinical_claim",
+      "evidence_needed": true,
+      "claim": "A pillow under your bump and one between your knees can make lying on your side more comfortable.",
+      "pregnancy_stage": "See the text",
+      "country_applicability": "India (app audience)",
+      "evidence_quality": {
+        "grade": null,
+        "note": "Not assessed. No grade is recorded unless the source states one or a qualified reviewer assigns it."
+      },
+      "sources": [
+        {
+          "source_id": "nhs-tiredness-sleep",
+          "relation": "supports",
+          "locator": "Sleeping position",
+          "passage_summary": "Pillows under the bump or between the knees may help.",
+          "quote": null,
+          "passage_verified": true,
+          "verified_on": "2026-11-12",
+          "verified_by": "AI assistant (Claude), extraction only",
+          "note": null
+        }
+      ],
+      "conflicts": [],
+      "limitations": [
+        "No Indian official source was found for this point in this pass; the support comes from WHO or other countries."
+      ],
+      "leads_not_verified": []
+    }
+  ],
+  "reviews": []
+}

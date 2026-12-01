@@ -1,0 +1,81 @@
+{
+  "id": "HW-067",
+  "content_type": "health_wording",
+  "where_in_app": "Learn: Antenatal check-ups: When to start",
+  "app_text": "The World Health Organization advises at least 8 check-ups during pregnancy. Follow the plan your doctor or health worker gives you.",
+  "route_to": [
+    "obstetrician",
+    "public-health expert"
+  ],
+  "claims": [
+    {
+      "id": "HW-067.a",
+      "claim": "WHO advises at least 8 antenatal check-ups (contacts).",
+      "pregnancy_stage": "Whole pregnancy (first contact by 12 weeks, then 20, 26, 30, 34, 36, 38 and 40 weeks in the WHO model)",
+      "country_applicability": "International recommendation; India's own programme guidance differs (see conflict).",
+      "evidence_quality": {
+        "grade": null,
+        "note": "Not assessed. No grade is recorded unless the source states one or a qualified reviewer assigns it."
+      },
+      "sources": [
+        {
+          "source_id": "mohfw-cho-mh-2022",
+          "relation": "differs",
+          "locator": "Page 11, service list for pregnant women",
+          "passage_summary": "Indian programme guidance for health centres asks staff to ensure four antenatal care checks, with registration in the first trimester.",
+          "quote": null,
+          "passage_verified": true,
+          "verified_on": "2026-11-12",
+          "verified_by": "AI assistant (Claude), extraction only",
+          "note": null
+        },
+        {
+          "source_id": "mohfw-booklet-expecting-mothers",
+          "relation": "differs",
+          "locator": "Page 4, Registration",
+          "passage_summary": "Says four antenatal check-ups are essential: in the first 3 months, 4th to 6th month, 7th to 8th month and 9th month.",
+          "quote": null,
+          "passage_verified": true,
+          "verified_on": "2026-11-12",
+          "verified_by": "AI assistant (Claude), extraction only",
+          "note": null
+        },
+        {
+          "source_id": "who-anc-2016-news",
+          "relation": "supports",
+          "locator": "News release, paragraphs on the 2016 model",
+          "passage_summary": "WHO's 2016 model raises the minimum from four visits to eight contacts, the first within 12 weeks, and says more contacts are linked to fewer perinatal deaths.",
+          "quote": null,
+          "passage_verified": true,
+          "verified_on": "2026-11-12",
+          "verified_by": "AI assistant (Claude), extraction only",
+          "note": null
+        }
+      ],
+      "conflicts": [
+        {
+          "between": [
+            "who-anc-2016-news",
+            "mohfw-cho-mh-2022",
+            "mohfw-booklet-expecting-mothers",
+            "mohfw-booklet-expecting-mothers"
+          ],
+          "what": "WHO advises at least 8 contacts; two Indian government documents (the booklet for mothers and the health-centre staff booklet) ask for 4 antenatal check-ups.",
+          "status": "OPEN - for the reviewer. Not resolved by counting sources. Indian official guidance has priority for the Indian context."
+        }
+      ],
+      "limitations": [
+        "Only the WHO news release was read, not the full 2016 guideline.",
+        "The Indian document is guidance for health-centre staff, not advice written for women; the current MoHFW antenatal guideline should be checked by the reviewer.",
+        "The app sentence is accurate as a statement of what WHO advises, but a woman in the government system may be offered 4 check-ups."
+      ],
+      "leads_not_verified": [
+        "NICE guideline NG201 (UK) also sets a number of antenatal appointments; the page could not be opened today."
+      ],
+      "kind": "clinical_claim",
+      "evidence_needed": true
+    }
+  ],
+  "app_content_version": "git f26148a (12 Nov 2026)",
+  "reviews": []
+}
