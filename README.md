@@ -92,6 +92,23 @@ every item) and the evidence behind each item is in [`reviewer_portal/`](reviewe
 (start at `reviewer_portal/summaries/INDEX.md`). Open disagreements between sources are listed for
 the reviewer rather than hidden.
 
+### Reviewer portal (web, full stack)
+
+A separate web app where invited clinicians record decisions on each item, with the evidence
+beside it. **[Try the demo](https://munendra07-tech.github.io/garbhmitra-app/portal-demo/)**
+(placeholder data only, nothing is saved, no real reviewer or health wording is shown).
+
+- **Frontend:** React 18, TypeScript, Vite, React Router; static files.
+- **Backend:** Supabase (PostgreSQL) with row level security and database functions, so the rules
+  hold even if the web page is modified: invite-only sign-in, items routed by profession,
+  decisions tied to a SHA-256 hash of the exact text and impossible to edit or delete, anonymised
+  reviewers, nobody can give themselves a clinical role, open source disagreements must be
+  acknowledged before approving, owner-only export and an append-only audit log.
+- **Tests:** 29 database tests that run as real Postgres roles (PGlite, no Docker) and 13 screen
+  tests (Vitest, Testing Library).
+- The portal is not connected to the app: approved wording reaches the app only through a
+  human-checked export. The live portal is not set up yet; its source is in a private repository.
+
 ## Built with
 
 Flutter (Dart), Android first. Local storage only. Main packages: shared_preferences,
